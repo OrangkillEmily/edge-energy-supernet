@@ -1,0 +1,78 @@
+# ==========================================
+# 1. Môi trường ảo & Hệ thống Python
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 2. Dữ liệu & Trọng số mô hình (Tránh tràn dung lượng Git)
+# ==========================================
+data/raw/*
+data/processed/*
+data/windows/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/windows/.gitkeep
+
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.pkl
+*.joblib
+*.h5
+*.parquet
+*.feather
+
+# ==========================================
+# 3. Nhật ký thực nghiệm (Logs) & Bộ nhớ đệm
+# ==========================================
+logs/*
+!logs/.gitkeep
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# 4. Jupyter Notebook & IDE
+# ==========================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# 5. Hệ điều hành & Biến môi trường
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.local
