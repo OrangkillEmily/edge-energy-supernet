@@ -1,0 +1,83 @@
+# ==============================================================================
+# Cấu hình dữ liệu cho tập LEAD 1.0 (Large-scale Energy Anomaly Detection)
+# Schema đồng nhất với configs/data_cpes_config.yaml để dùng chung pipeline preprocessing/
+# ==============================================================================
+
+dataset:
+  name: "lead_1_0"                          # Định danh tập dữ liệu dùng cho log, checkpoint và kết quả
+  description: "Dữ liệu tiêu thụ điện theo giờ của các tòa nhà thương mại (LEAD 1.0)"
+  freq: "1h"                                # Tần suất lấy mẫu chuẩn của LEAD 1.0 (1 giờ/mẫu)
+  timestamp_col: "timestamp"                # Tên cột mốc thời gian trong file CSV gốc
+  timestamp_format: null                    # null = để pandas tự nhận diện định dạng ISO datetime
+  label_col: "anomaly"                      # Tên cột nhãn bất thường nhị phân (0: bình thường, 1: bất thường)
+  group_by_col: "building_id"               # Phân nhóm theo từng tòa nhà để tránh trộn chuỗi giữa các tòa nhà
+  sort_by_time: true                        # Bắt buộc sắp xếp tăng dần theo thời gian trong từng nhóm
+  train_on_normal_only: true                # Chỉ huấn luyện mô hình tái tạo trên dữ liệu bình thường (label == 0)
+
+paths:
+  raw_dir: "data/raw/lead"                  # Thư mục chứa file dữ liệu thô tải từ Kaggle LEAD 1.0
+  raw_file: "train.csv"                     # Tên file CSV thô chính (gồm building_id, timestamp, meter_reading, anomaly)
+  processed_dir: "data/processed/lead"      # Thư mục lưu dữ liệu đã làm sạch và sinh đặc trưng
+  windows_dir: "data/windows/lead"          # Thư mục lưu các tensor cửa sổ trượt (train/val/test .npy/.npz)
+  scaler_path: "data/processed/lead/scaler.pkl" # Đường dẫn lưu bộ chuẩn hóa đã fit trên tập train
+
+features:
+  raw_features:                             # Danh sách cột đo lường gốc đưa vào mô hình
+    - "meter_reading"                       # Chỉ số tiêu thụ điện năng (kWh) của đồng hồ tòa nhà
+  target_features:                          # Danh sách cột dùng để tính lỗi tái tạo (không tính lỗi trên đặc trưng thời gian)
+    - "meter_reading"
+  time_features:
+    enabled: true                           # Bật sinh đặc trưng thời gian để mô hình nắm bắt chu kỳ sinh hoạt
+    components:                             # Các thành phần thời gian cần trích xuất từ timestamp_col
+      - "hour"                              # Giờ trong ngày (0-23) - phản ánh chu kỳ sáng/tối, giờ làm việc
+      - "day_of_week"                       # Thứ trong tuần (0-6) - phân biệt ngày làm việc và cuối tuần
+      - "month"                             # Tháng trong năm (1-12) - phản ánh tính mùa vụ (HVAC/điều hòa)
+    cyclical_encoding: true                 # Mã hóa vòng tròn sin/cos để tránh bước nhảy gián đoạn (vd: 23h -> 0h)
+    include_raw_components: false           # Chỉ giữ cặp sin/cos giúp giảm số chiều và gọn nhẹ cho thiết bị Edge
+
+cleaning:
+  drop_duplicates: true                     # Loại bỏ các bản ghi trùng cặp (group_by_col, timestamp_col)
+  handle_missing:
+    method: "linear"                        # Nội suy tuyến tính theo thời gian trong từng tòa nhà
+    max_gap: 6                              # Chỉ nội suy tối đa 6 giờ liên tiếp; mất dữ liệu lâu hơn sẽ không nội suy giả
+    fallback: "drop"                        # Loại bỏ đoạn/cửa sổ vẫn còn NaN sau khi nội suy (không điền 0 gây bất thường giả)
+  outlier_handling:
+    enabled: true                           # Cắt nhiễu cảm biến cực đoan trước khi huấn luyện
+    apply_to_train_only: true               # Tuyệt đối chỉ áp dụng trên tập train, giữ nguyên tập val/test để đánh giá thật
+    method: "clip_quantile"                 # Cắt ngưỡng theo phân vị để giữ ổn định mà không làm mất mẫu
+    lower_quantile: 0.001                   # Ngưỡng phân vị dưới (0.1%)
+    upper_quantile: 0.999                   # Ngưỡng phân vị trên (99.9%)
+    clip_negative_values: true              # Điện năng tiêu thụ (meter_reading) không thể âm nên cắt dưới tại 0.0
+
+splitting:
+  method: "expanding_window"                # Time-Series Cross-Validation cửa sổ mở rộng theo trục thời gian
+  n_folds: 5                                # Số fold đánh giá trượt tăng dần theo thời gian
+  min_train_ratio: 0.40                     # Tỷ lệ tối thiểu dữ liệu huấn luyện ở fold đầu tiên
+  val_ratio: 0.15                           # Tỷ lệ tập validation ngay sau train (dùng cho early stopping & chọn ngưỡng)
+  test_ratio: 0.15                          # Tỷ lệ tập test ở cuối chuỗi (hold-out đánh giá tổng quát hóa tương lai)
+  gap: 48                                   # Khoảng đệm (48 giờ = window_size) giữa các tập để cửa sổ trượt không giao nhau
+  shuffle: false                            # Bắt buộc false để bảo toàn thứ tự thời gian, chống rò rỉ dữ liệu tương lai
+  split_within_group: true                  # Chia theo trục thời gian độc lập bên trong từng building_id
+
+normalization:
+  scaler: "robust"                          # Dùng RobustScaler (median/IQR) vì phân phối điện năng lệch phải và có đỉnh đột biến
+  fit_on_train_only: true                   # Chỉ fit tham số scaler trên tập train của từng fold, chống data leakage
+  per_group: true                           # Chuẩn hóa riêng từng tòa nhà vì quy mô công suất chênh lệch lớn giữa các building_id
+  eps: 1.0e-8                               # Hằng số ổn định số học tránh chia cho 0 khi đồng hồ đứng yên (IQR = 0)
+
+windowing:
+  window_size: 48                           # Độ dài cửa sổ 48 giờ (2 chu kỳ ngày-đêm) bắt tốt nhịp tải tòa nhà & vẫn nhẹ cho Edge
+  stride_train: 1                           # Bước trượt 1 giờ khi train để tận dụng tối đa số lượng mẫu cửa sổ
+  stride_eval: 1                            # Bước trượt 1 giờ khi đánh giá để phát hiện bất thường đúng từng mốc thời gian
+  respect_group_boundary: true              # Không bao giờ tạo cửa sổ bắc cầu qua 2 tòa nhà (building_id) khác nhau
+  label_strategy: "last"                    # Gán nhãn cửa sổ theo mốc cuối cùng, khớp kịch bản phát hiện trực tuyến trên Edge
+  drop_incomplete: true                     # Loại bỏ cửa sổ cuối không đủ 48 bước thay vì zero-padding gây méo dữ liệu
+
+anomaly_detection:
+  error_metric: "mae"                       # Dùng MAE để bền vững hơn trước nhiễu nhỏ và dễ diễn giải theo đơn vị điện năng
+  aggregation: "mean"                       # Gộp lỗi tái tạo theo trung bình trên cửa sổ/kênh thành 1 anomaly score
+  threshold_method: "percentile"            # Chọn ngưỡng theo phân vị (nhanh, ổn định cho dữ liệu tòa nhà); hỗ trợ "percentile" | "pot"
+  percentile_q: 99.0                        # Ngưỡng phân vị thứ 99 trên phân phối lỗi tập validation bình thường
+  pot_risk: 0.001                           # Tham số rủi ro báo động giả (dùng khi chuyển threshold_method sang "pot")
+  pot_init_level: 0.98                      # Ngưỡng phân vị khởi tạo đuôi (dùng khi chuyển threshold_method sang "pot")
+  calibrate_on: "val"                       # Chỉ hiệu chuẩn ngưỡng trên tập validation, tuyệt đối không dùng tập test

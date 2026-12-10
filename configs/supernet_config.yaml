@@ -1,0 +1,95 @@
+# ==============================================================================
+# Cấu hình không gian tìm kiếm & huấn luyện Elastic TCN Autoencoder Supernetwork
+# Hỗ trợ Weight Sharing (Sandwich Rule + In-Place Distillation) và xuất ONNX cho Edge
+# ==============================================================================
+
+architecture_base:
+  model_name: "elastic_tcn_autoencoder"     # Tên kiến trúc siêu mạng chuẩn hóa cho log và checkpoint
+  in_channels: null                         # null = tự động lấy từ dataset (vd: LEAD 1.0 = 7, CPES = 13 gồm raw + time features)
+  out_channels: null                        # null = tự động lấy theo target_features của dataset (vd: LEAD 1.0 = 1, CPES = 7)
+  window_size: null                         # null = tự động đồng bộ từ configs/data_*_config.yaml (LEAD = 48, CPES = 60)
+  activation: "relu"                        # Hàm kích hoạt ("relu" | "gelu"); chọn "relu" vì nhanh nhất trên CPU Edge & chuẩn INT8 ONNX
+  use_causal_conv: true                     # Bắt buộc Causal Conv1d (chỉ padding bên trái) để không nhìn thấy bước tương lai t+1
+  use_residual: true                        # Bật kết nối dư (residual 1x1 conv) giúp TCN sâu 3-4 lớp hội tụ ổn định khi chia sẻ trọng số
+  norm_type: "batch_norm"                   # Kiểu chuẩn hóa ("batch_norm" | "group_norm" | "none") tương thích cắt lát kênh
+  recalibrate_bn: true                      # Bắt buộc hiệu chuẩn lại thống kê BN (running mean/var) cho từng subnet sau khi cắt lát
+  bn_recalibration_batches: 32              # Số batch dữ liệu train (no_grad) dùng để cập nhật lại BN trước khi đánh giá/export
+  dropout: 0.1                              # Tỷ lệ dropout chống overfitting khi huấn luyện supernet (tự tắt ở chế độ eval/ONNX)
+
+search_space:
+  symmetric_decoder: true                   # Decoder đối xứng gương với Encoder để giữ cấu trúc Autoencoder cân bằng và gọn không gian
+  per_layer_elastic: true                   # true = mỗi lớp chọn độc lập (channels, kernel_size); false = mọi lớp dùng chung 1 cấu hình
+  channel_slicing: "prefix"                 # Cắt lát theo tiền tố [:c_out, :c_in, :] bảo toàn trọng số cốt lõi cho mọi subnet
+  kernel_slicing: "causal_right"            # Với Causal Conv1d, lấy k trọng số cuối [:, :, -k:] để luôn căn thẳng với mốc hiện tại t
+
+  # Các chiều đàn hồi của siêu mạng:
+  encoder_layers: [2, 3, 4]                 # Số khối TCN trong Encoder (Decoder có số khối đối xứng tương ứng)
+  channel_choices: [16, 32, 48, 64]         # Số kênh ẩn ở mỗi khối TCN (max = 64 là chiều rộng lớn nhất của Supernet)
+  kernel_size_choices: [3, 5, 7]            # Kích thước bộ lọc tích chập 1D (max = 7 là kernel lớn nhất của Supernet)
+  dilation_base_choices: [1, 2]             # Cơ số dilation tạo chuỗi lũy thừa [b^0, b^1, ..., b^(L-1)] (vd b=2, L=4 -> [1, 2, 4, 8])
+  latent_dim_choices: [8, 16, 32]           # Số chiều nút cổ chai (bottleneck latent space) nén biểu diễn chuỗi thời gian
+
+  # ----------------------------------------------------------------------------
+  # CÁCH TÍNH TỔNG KÍCH THƯỚC KHÔNG GIAN TÌM KIẾM:
+  # - Ký hiệu: |L| = 3 (encoder_layers), |C| = 4 (channel_choices),
+  #            |K| = 3 (kernel_size_choices), |D| = 2 (dilation_base_choices),
+  #            |Z| = 3 (latent_dim_choices).
+  #
+  # 1) Chế độ đàn hồi từng lớp (per_layer_elastic: true - mặc định cho NSGA-II):
+  #    Mỗi lớp i trong L lớp chọn độc lập cặp (C_i, K_i) nên có (|C| * |K|)^L = 12^L cách.
+  #    Tổng số kiến trúc = (12^2 + 12^3 + 12^4) * |D| * |Z|
+  #                      = (144 + 1,728 + 20,736) * 2 * 3
+  #                      = 22,608 * 6 = 135,648 kiến trúc (không thể vét cạn trên Edge -> cần NSGA-II).
+  #
+  # 2) Chế độ đồng nhất toàn mạng (per_layer_elastic: false - dùng khi debug nhanh):
+  #    Tổng số kiến trúc = |L| * |C| * |K| * |D| * |Z|
+  #                      = 3 * 4 * 3 * 2 * 3 = 216 kiến trúc.
+  # ----------------------------------------------------------------------------
+
+training:
+  seed: 42                                  # Hạt giống ngẫu nhiên cố định đảm bảo tái lập huấn luyện supernet
+  epochs: 100                               # Tổng số epoch huấn luyện siêu mạng (One-Shot Training)
+  batch_size: 64                            # Kích thước mini-batch cân bằng tốc độ train GPU/CPU và độ ổn định BN
+  learning_rate: 1.0e-3                     # Tốc độ học khởi tạo cho AdamW
+  min_lr: 1.0e-5                            # Tốc độ học tối thiểu ở cuối chu kỳ Cosine Annealing
+  weight_decay: 1.0e-4                      # Hệ số điều chuẩn L2 tách biệt của AdamW giúp tránh overfitting trọng số chia sẻ
+  grad_clip_norm: 1.0                       # Cắt chuẩn gradient (gradient clipping) chống nổ gradient khi gộp 4 subnet/step
+  loss_fn: "mse"                            # Hàm mất mát tái tạo gốc ("mse" | "mae" | "huber")
+  optimizer: "adamw"                        # Bộ tối ưu AdamW chuẩn cho mạng tích chập sâu và weight sharing
+  scheduler: "cosine"                       # Giảm learning rate mượt theo CosineAnnealingLR
+  warmup_epochs: 5                          # Số epoch khởi động tăng dần learning rate giúp ổn định giai đoạn đầu
+  early_stopping_patience: 15               # Dừng sớm nếu validation loss trên các subnet chuẩn (max/mid/min) không cải thiện sau 15 epoch
+  checkpoint_dir: "checkpoints/supernet"    # Thư mục lưu trọng số siêu mạng tốt nhất
+  save_best_only: true                      # Chỉ lưu checkpoint có tổng validation loss trung bình (max/mid/min) thấp nhất
+
+  strategy: "sandwich_rule"                 # Chiến lược huấn luyện siêu mạng theo Sandwich Rule (max + min + k random subnets/step)
+  sandwich_rule:
+    always_train_max: true                  # Luôn cập nhật subnet lớn nhất (giới hạn trên năng lực biểu diễn) ở mỗi step
+    always_train_min: true                  # Luôn cập nhật subnet nhỏ nhất (giới hạn dưới độ nhẹ cho Edge) ở mỗi step
+    n_random_subnets: 2                     # Số subnet ngẫu nhiên lấy mẫu thêm mỗi step (tổng = 1 max + 1 min + 2 random = 4 subnets/step)
+
+  in_place_distillation:
+    enabled: true                           # Dùng đầu ra tái tạo của max-net trong cùng step làm soft target chưng cất cho min & random subnets
+    alpha: 0.5                              # Tỷ lệ pha trộn: total_loss = (1 - alpha) * recon_loss + alpha * distill_loss
+    loss_type: "mse"                        # Hàm đo sai lệch giữa đầu ra của subnet nhỏ và đầu ra của max-net (teacher)
+
+  progressive_shrinking:
+    enabled: false                          # Tắt mặc định để giữ pipeline gọn; bật true làm phương án dự phòng nếu xảy ra co-adaptation mạnh
+    warmup_max_epochs: 20                   # Số epoch chỉ train max-net trước khi mở dần các chiều đàn hồi (khi enabled: true)
+    stages:                                 # Thứ tự mở khóa thu nhỏ từng chiều theo phong cách Once-for-All (OFA)
+      - "full"                              # Giai đoạn 1: Chỉ huấn luyện max-net
+      - "kernel"                            # Giai đoạn 2: Mở đàn hồi kernel_size
+      - "depth"                             # Giai đoạn 3: Mở đàn hồi encoder_layers
+      - "width"                             # Giai đoạn 4: Mở đàn hồi channel_choices & latent_dim
+
+onnx_export:
+  opset_version: 17                         # Phiên bản ONNX Opset 17 ổn định, tương thích tốt với PyTorch >= 2.2 và ONNX Runtime >= 1.17
+  simplify: true                            # Tự động tối ưu đồ thị bằng onnx-simplifier (onnxsim) trước khi đo hiệu năng trên Edge
+  dynamic_batch: false                      # Tắt dynamic axes để cố định kích thước tensor tĩnh, tối ưu tối đa tốc độ & bộ nhớ trên Edge
+  batch_size: 1                             # Cố định batch_size = 1 phản ánh đúng kịch bản suy luận luồng thời gian thực (real-time streaming)
+  do_constant_folding: true                 # Gấp hằng số & gộp BatchNorm vào Conv1d để giảm số phép tính khi chạy ONNX Runtime
+  input_names: ["input_window"]             # Tên nút đầu vào chuẩn hóa cho script export_onnx.py và edge_inference.py
+  output_names: ["reconstructed_window"]    # Tên nút đầu ra chuẩn hóa để tính lỗi tái tạo trên thiết bị Edge
+  export_dir: "checkpoints/onnx"            # Thư mục lưu các file .onnx của subnet sau khi trích xuất
+  verify_with_ort: true                     # Tự động kiểm tra sai số giữa PyTorch và ONNX Runtime ngay sau khi export
+  atol: 1.0e-4                              # Ngưỡng sai số tuyệt đối tối đa cho phép khi xác thực xuất ONNX

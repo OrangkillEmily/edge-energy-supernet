@@ -1,0 +1,97 @@
+# ==============================================================================
+# Cấu hình dữ liệu cho tập CPES (Cyber-Physical Energy System - Đa biến)
+# Schema đồng nhất với configs/data_lead_config.yaml để dùng chung pipeline preprocessing/
+# ==============================================================================
+
+dataset:
+  name: "cpes"                              # Định danh tập dữ liệu dùng cho log, checkpoint và kết quả
+  description: "Dữ liệu cảm biến điện năng đa biến hệ thống năng lượng vật lý-mạng (CPES)"
+  freq: "1min"                              # Tần suất lấy mẫu mặc định (cập nhật lại thành "1s" / "5s" / "15min" theo file thô thực tế)
+  timestamp_col: "timestamp"                # Tên cột mốc thời gian (đối chiếu với header file CSV thô khi tải về)
+  timestamp_format: null                    # null = để pandas tự nhận diện định dạng datetime
+  label_col: "anomaly"                      # Tên cột nhãn bất thường/tấn công (0: bình thường, 1: sự cố/tấn công mạng)
+  group_by_col: null                        # null nếu là 1 hệ thống đơn nhất; đổi thành "subsystem_id" nếu file có nhiều phân hệ
+  sort_by_time: true                        # Bắt buộc sắp xếp tăng dần theo thời gian trước khi làm sạch và cắt cửa sổ
+  train_on_normal_only: true                # Chỉ huấn luyện mô hình tái tạo trên trạng thái vận hành bình thường (label == 0)
+
+paths:
+  raw_dir: "data/raw/cpes"                  # Thư mục chứa file dữ liệu thô CPES sau khi tải về
+  raw_file: "cpes_raw.csv"                  # TODO: Cập nhật đúng tên file CSV thô sau khi tải dữ liệu CPES
+  processed_dir: "data/processed/cpes"      # Thư mục lưu dữ liệu đã làm sạch và sinh đặc trưng
+  windows_dir: "data/windows/cpes"          # Thư mục lưu các tensor cửa sổ trượt (train/val/test .npy/.npz)
+  scaler_path: "data/processed/cpes/scaler.pkl" # Đường dẫn lưu bộ chuẩn hóa đã fit trên tập train
+
+features:
+  # TODO: Cập nhật danh sách tên cột cảm biến khớp 100% với header file thô CPES khi tải về
+  raw_features:                             # Danh sách các kênh cảm biến điện năng và trạng thái vật lý đầu vào
+    - "voltage_v"                           # Kênh giữ chỗ: Điện áp nút/pha (V)
+    - "current_a"                           # Kênh giữ chỗ: Dòng điện tải/đường dây (A)
+    - "active_power_kw"                     # Kênh giữ chỗ: Công suất tác dụng (kW)
+    - "reactive_power_kvar"                 # Kênh giữ chỗ: Công suất phản kháng (kVAr)
+    - "power_factor"                        # Kênh giữ chỗ: Hệ số công suất (cos phi)
+    - "frequency_hz"                        # Kênh giữ chỗ: Tần số lưới điện (Hz)
+    - "bus_temperature_c"                   # Kênh giữ chỗ: Nhiệt độ thiết bị/thanh cái (°C)
+  # TODO: Đồng bộ danh sách cột mục tiêu với raw_features thực tế (các kênh cần tính lỗi tái tạo)
+  target_features:
+    - "voltage_v"
+    - "current_a"
+    - "active_power_kw"
+    - "reactive_power_kvar"
+    - "power_factor"
+    - "frequency_hz"
+    - "bus_temperature_c"
+  time_features:
+    enabled: true                           # Bật sinh đặc trưng thời gian giúp bắt quy luật tải định kỳ của lưới điện
+    components:                             # Các thành phần thời gian cần trích xuất từ timestamp_col
+      - "hour"                              # Giờ trong ngày (0-23) - phân biệt giờ cao điểm/thấp điểm
+      - "day_of_week"                       # Thứ trong tuần (0-6) - phản ánh phụ tải công nghiệp/dân dụng
+      - "month"                             # Tháng trong năm (1-12) - phản ánh biến thiên theo mùa
+    cyclical_encoding: true                 # Mã hóa vòng tròn sin/cos để đảm bảo tính liên tục qua ranh giới chu kỳ
+    include_raw_components: false           # Chỉ giữ cặp sin/cos để tránh thừa chiều và giảm FLOPs trên thiết bị Edge
+
+cleaning:
+  drop_duplicates: true                     # Loại bỏ bản ghi trùng mốc thời gian do lỗi truyền tin cảm biến/SCADA
+  handle_missing:
+    method: "linear"                        # Nội suy tuyến tính ngắn hạn khi cảm biến mất gói tin thoáng qua
+    max_gap: 5                              # Chỉ nội suy tối đa 5 bước liên tiếp; mất kết nối dài hơn không nội suy giả
+    fallback: "drop"                        # Loại bỏ mẫu/cửa sổ còn thiếu sau nội suy để tránh tạo tín hiệu méo
+  outlier_handling:
+    enabled: true                           # Xử lý nhiễu đo lường cục bộ trên tập train trước khi huấn luyện
+    apply_to_train_only: true               # Tuyệt đối giữ nguyên ngoại lai trên tập val/test vì đó có thể là sự cố/tấn công thật
+    method: "clip_quantile"                 # Cắt theo phân vị để bảo vệ bộ chuẩn hóa khỏi nhiễu đột biến khi train
+    lower_quantile: 0.001                   # Ngưỡng phân vị dưới (0.1%)
+    upper_quantile: 0.999                   # Ngưỡng phân vị trên (99.9%)
+    clip_negative_values: false             # Giữ giá trị âm vì công suất phản kháng/dòng đảo chiều trong CPES có thể âm
+
+splitting:
+  method: "expanding_window"                # Time-Series Cross-Validation cửa sổ mở rộng theo trục thời gian
+  n_folds: 5                                # Số fold đánh giá trượt tăng dần theo thời gian
+  min_train_ratio: 0.40                     # Tỷ lệ tối thiểu dữ liệu huấn luyện ở fold đầu tiên
+  val_ratio: 0.15                           # Tỷ lệ tập validation ngay sau train để chọn ngưỡng và early stopping
+  test_ratio: 0.15                          # Tỷ lệ tập test ở cuối chuỗi để đánh giá tổng quát hóa theo thời gian
+  gap: 60                                   # Khoảng đệm (60 bước = window_size) tránh cửa sổ trượt chồng lấn giữa các tập
+  shuffle: false                            # Bắt buộc false để chống rò rỉ dữ liệu từ tương lai vào quá khứ
+  split_within_group: false                 # false khi group_by_col là null; bật true nếu cấu hình group_by_col: "subsystem_id"
+
+normalization:
+  scaler: "standard"                        # Dùng StandardScaler (z-score) để đồng bộ thang đo đa kênh cảm biến (V, A, Hz, kW)
+  fit_on_train_only: true                   # Chỉ fit mean/std trên tập train của từng fold, tuyệt đối không rò rỉ từ val/test
+  per_group: false                          # Chuẩn hóa theo từng kênh cảm biến trên toàn hệ thống (bật true nếu có nhiều phân hệ)
+  eps: 1.0e-8                               # Hằng số nhỏ tránh chia cho 0 khi có kênh cảm biến gần như hằng số (vd: tần số ổn định)
+
+windowing:
+  window_size: 60                           # Độ dài cửa sổ 60 bước (1 giờ ở 1min hoặc 1 phút ở 1s) đủ bắt động học đa biến CPES
+  stride_train: 2                           # Bước trượt 2 khi train để giảm dư thừa mẫu ở chuỗi mật độ cao và tăng tốc huấn luyện
+  stride_eval: 1                            # Bước trượt 1 khi đánh giá để phát hiện sự cố/tấn công theo từng bước thời gian thực
+  respect_group_boundary: true              # Luôn tôn trọng ranh giới phân hệ nếu group_by_col được kích hoạt sau này
+  label_strategy: "last"                    # Gán nhãn theo mốc cuối cửa sổ để phản ánh đúng độ trễ phát hiện trực tuyến trên Edge
+  drop_incomplete: true                     # Bỏ các cửa sổ cuối thiếu độ dài thay vì padding làm sai lệch động học cảm biến
+
+anomaly_detection:
+  error_metric: "mse"                       # Dùng MSE để khuếch đại mạnh các cú sốc đột biến điện áp/dòng điện/tần số trong CPES
+  aggregation: "mean"                       # Gộp lỗi tái tạo đa kênh thành 1 điểm bất thường vô hướng cho mỗi cửa sổ
+  threshold_method: "pot"                   # Dùng POT (Extreme Value Theory) để bắt chính xác phần đuôi lỗi đột biến; hỗ trợ "percentile" | "pot"
+  percentile_q: 99.0                        # Ngưỡng phân vị dự phòng (dùng khi chuyển threshold_method sang "percentile")
+  pot_risk: 0.001                           # Xác suất báo động giả mục tiêu (q) cho thuật toán Peaks-Over-Threshold
+  pot_init_level: 0.98                      # Ngưỡng phân vị khởi tạo chọn vùng đuôi cực trị cho POT
+  calibrate_on: "val"                       # Chỉ hiệu chuẩn ngưỡng trên tập validation, không chạm vào tập test
