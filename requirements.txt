@@ -1,49 +1,27 @@
-# ==============================================================================
-# 1. Xử lý dữ liệu, Cấu hình & Tính toán khoa học
-# ==============================================================================
 numpy>=1.26.0,<2.0.0
 pandas>=2.1.0
 scipy>=1.11.0
 scikit-learn>=1.3.0
 pyyaml>=6.0.1
 tqdm>=4.66.0
-
-# ==============================================================================
-# 2. Deep Learning, Siêu mạng & Tóm tắt kiến trúc (PyTorch)
-# ==============================================================================
-# Lưu ý: Nếu máy có GPU NVIDIA, hãy cài PyTorch bản hỗ trợ CUDA tại pytorch.org trước
 torch>=2.2.0
-torchinfo>=1.8.0                   # Tự động xuất tóm tắt kiến trúc các lớp
-thop>=0.1.1.post2209072238         # Tính toán FLOPs và số tham số (Params) lý thuyết
-
-# ==============================================================================
-# 3. Xuất mô hình & Suy luận trên thiết bị biên (Edge Deployment)
-# ==============================================================================
+torchinfo>=1.8.0
+thop>=0.1.1.post2209072238
 onnx>=1.15.0
-onnxruntime>=1.17.0                # Chạy suy luận & đo đạc trên Docker (x86) và Android/Termux (ARM)
-onnxsim>=0.4.35                    # Tối ưu hóa đồ thị tính toán ONNX
-
-# ==============================================================================
-# 4. Tối ưu hóa đa mục tiêu (NSGA-II & Pareto Frontier)
-# ==============================================================================
-pymoo>=0.6.1                       # Thuật toán di truyền đa mục tiêu NSGA-II và phân tích Pareto
-
-# ==============================================================================
-# 5. Đo lường tài nguyên phần cứng (Hardware Profiling)
-# ==============================================================================
-psutil>=5.9.8                      # Đo Peak RAM (MB) và mức sử dụng CPU (%)
-
-# ==============================================================================
-# 6. Tự động hóa Báo cáo (report.py & render_report.py)
-# ==============================================================================
-tabulate>=0.9.0                    # Bắt buộc để pandas.to_markdown() xuất bảng đẹp
-markdown>=3.5.0                    # Chuyển đổi báo cáo từ .md sang .html (AUTO_REPORT.html)
-jinja2>=3.1.0                      # Hỗ trợ đổ dữ liệu vào template báo cáo
-
-# ==============================================================================
-# 7. Trực quan hóa dữ liệu & Ứng dụng Demo
-# ==============================================================================
+onnxruntime>=1.17.0
+onnxsim>=0.4.35
+pymoo>=0.6.1
+psutil>=5.9.8
+tabulate>=0.9.0
+markdown>=3.5.0
+jinja2>=3.1.0
 matplotlib>=3.8.0
 seaborn>=0.13.0
 plotly>=5.18.0
-streamlit>=1.32.0                  # Chạy ứng dụng Demo tương tác trong app/streamlit_app.py
+streamlit>=1.32.0
+
+# Máy không GPU: Chỉ cần chạy pip install -r requirements.txt là tự động lấy bản CPU (torch + onnxruntime) và chạy ngay.
+# Máy có GPU NVIDIA: Chạy pip install -r requirements.txt trước, sau đó chạy thêm 2 lệnh ghi đè bản GPU (lưu ý chỉ cài onnxruntime-gpu, gỡ onnxruntime CPU ra để tránh xung đột):
+# pip uninstall -y torch onnxruntime
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+# pip install onnxruntime-gpu
