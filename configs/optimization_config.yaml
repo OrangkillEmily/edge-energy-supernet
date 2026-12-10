@@ -1,0 +1,101 @@
+# ==============================================================================
+# Cấu hình tối ưu hóa đa mục tiêu NSGA-II (Measurement-Driven Architecture Search)
+# Liên kết trực tiếp với configs/hardware_config.yaml và configs/supernet_config.yaml
+# ==============================================================================
+
+references:
+  hardware_config_path: "configs/hardware_config.yaml"   # Đường dẫn file cấu hình phần cứng & constraint_profiles
+  supernet_config_path: "configs/supernet_config.yaml"   # Đường dẫn file không gian tìm kiếm Elastic TCN Supernetwork
+  target_device: "docker_x86"                            # Khóa thiết bị đích khớp với hardware_config.yaml -> devices
+
+algorithm:
+  name: "NSGA2"                             # Thuật toán tối ưu hóa tiến hóa đa mục tiêu (dùng thư viện pymoo)
+  seed: 42                                  # Hạt giống ngẫu nhiên cố định đảm bảo tái lập Pareto Front
+  pop_size: 40                              # Kích thước quần thể mỗi thế hệ
+  n_gen: 50                                 # Số thế hệ tiến hóa (tổng ~2,000 lượt đánh giá ứng viên kiến trúc)
+  crossover_prob: 0.9                       # Xác suất lai ghép (crossover) cao để kết hợp hiệu quả các gen kiến trúc tốt
+  crossover_type: "uniform"                 # Lai ghép đồng nhất phù hợp với vector gen rời rạc (layers, channels, kernel, dilation, latent)
+  mutation_prob: 0.1                        # Xác suất đột biến 10% giúp duy trì đa dạng quần thể, tránh hội tụ sớm cục bộ
+  mutation_type: "random_reset"             # Đột biến rời rạc đổi sang giá trị hợp lệ khác trong search_space
+  eliminate_duplicates: true                # Loại bỏ cá thể trùng cấu trúc kiến trúc trong cùng thế hệ để không lãng phí đánh giá
+
+objectives:
+  primary_accuracy_metric: "f1_score"       # Chỉ số chất lượng chính ("f1_score" | "pr_auc") dùng tạo mục tiêu 1 - metric
+  latency_metric: "latency_p95_ms"          # Khớp hardware_config.yaml -> profiling.metrics ("latency_p95_ms" | "latency_mean_ms")
+
+  # 3 mục tiêu tối thiểu hóa chính cho tối ưu hóa dựa trên đo đạc thực tế (Measurement-Driven NAS)
+  measurement_driven_objectives:
+    - name: "error_rate"                    # Mục tiêu 1: Tối thiểu hóa sai số phát hiện bất thường
+      expression: "1 - f1_score"            # Có thể đổi sang "1 - pr_auc" khi primary_accuracy_metric là "pr_auc"
+      direction: "minimize"                 # Chiều tối ưu hóa bắt buộc của pymoo
+      source: "validation"                  # Tính trực tiếp trên tập validation sau khi hiệu chuẩn BN
+    - name: "latency_ms"                    # Mục tiêu 2: Tối thiểu hóa độ trễ suy luận thực tế trên phần cứng Edge
+      metric_key: "latency_p95_ms"          # Khóa tham chiếu sang kết quả đo thực tế / surrogate từ hardware_config.yaml
+      direction: "minimize"
+      source: "hardware_measurement"
+    - name: "peak_ram_mb"                   # Mục tiêu 3: Tối thiểu hóa đỉnh RAM tiêu thụ thực tế trên phần cứng Edge
+      metric_key: "peak_ram_mb"             # Khóa tham chiếu sang kết quả đo thực tế / surrogate từ hardware_config.yaml
+      direction: "minimize"
+      source: "hardware_measurement"
+
+  # 3 mục tiêu lý thuyết (Proxy-based NAS) dùng để đối chiếu trong Experiment 03 (chứng minh hạn chế của FLOPs/Params)
+  theoretical_baseline_objectives:
+    - name: "error_rate"                    # Mục tiêu 1: Giữ nguyên sai số phát hiện để so sánh công bằng
+      expression: "1 - f1_score"
+      direction: "minimize"
+      source: "validation"
+    - name: "flops"                         # Mục tiêu 2 (lý thuyết): Số phép tính dấu phẩy động tính bằng thop
+      metric_key: "flops"
+      direction: "minimize"
+      source: "theoretical_thop"
+    - name: "params"                        # Mục tiêu 3 (lý thuyết): Tổng số tham số mô hình
+      metric_key: "params"
+      direction: "minimize"
+      source: "theoretical_thop"
+
+hardware_evaluation:
+  mode: "surrogate_assisted"                # Chế độ đánh giá ("surrogate_assisted" | "direct_measurement")
+  n_profile_samples: 150                    # Số subnet đại diện được export ONNX và đo thật trên thiết bị để huấn luyện surrogate
+  sampling_strategy: "lhs_with_extremes"    # Latin Hypercube Sampling kết hợp điểm biên (max-net, min-net) phủ đều không gian tìm kiếm
+  surrogate_model:
+    type: "random_forest"                   # Bộ dự đoán phi tuyến ("random_forest" | "gbrt" | "mlp") bằng scikit-learn, học tốt với 150 mẫu
+    targets:                                # Các chỉ số phần cứng được dự đoán bởi mô hình thay thế (surrogate)
+      - "latency_p95_ms"
+      - "latency_mean_ms"
+      - "peak_ram_mb"
+    n_estimators: 200                       # Số cây quyết định cho RandomForestRegressor
+    cv_folds: 5                             # Kiểm định chéo 5-fold đánh giá độ chính xác (R2, Spearman) của surrogate
+    min_spearman_threshold: 0.90            # Ngưỡng tương quan hạng tối thiểu để xác nhận surrogate đáng tin cậy cho NSGA-II
+  verify_pareto_front_on_hardware: true     # Bắt buộc đo thật 100% mọi nghiệm trên Pareto Front cuối cùng để loại bỏ sai số surrogate
+  pareto_verification_ratio: 1.0            # 1.0 = xác thực thực tế 100% toàn bộ nghiệm Pareto Front trên thiết bị đích
+  cache_measurements: true                  # Lưu đệm kết quả đo theo mã băm kiến trúc để tái sử dụng qua nhiều lần chạy
+  cache_path: "results/hardware_profiles/measurement_cache.json"
+
+selection:
+  default_profile: "balanced"               # Kịch bản mặc định khớp khóa trong hardware_config.yaml -> constraint_profiles
+  constraint_filtering:
+    enabled: true                           # Bước 1: Lọc các nghiệm trên Pareto Front thỏa mãn ngưỡng cứng của constraint_profiles
+    fallback_if_empty: "nearest_feasible"   # Nếu không có nghiệm thỏa mãn đồng thời mọi ngưỡng, chọn nghiệm ít vi phạm nhất
+  ranking_method: "weighted_tchebycheff"    # Bước 2: Xếp hạng chọn nghiệm tối ưu ("weighted_tchebycheff" | "knee_point")
+  weighted_tchebycheff:
+    use_profile_weights: true               # Lấy vector trọng số objective_weights từ hardware_config.yaml -> constraint_profiles
+    normalize_objectives: true              # Chuẩn hóa min-max 3 mục tiêu về [0, 1] để tránh lệch thang đo giữa F1, ms và MB
+    augmentation_rho: 0.05                  # Hệ số tăng cường (Augmented Tchebycheff) tránh chọn điểm Pareto yếu
+  knee_point:
+    enabled: true                           # Đồng thời xác định điểm khuỷu (knee point) phục vụ trực quan hóa và so sánh
+    method: "utopia_distance"               # Chọn điểm gần điểm lý tưởng (0, 0, 0) nhất theo khoảng cách Euclid sau chuẩn hóa
+  correlation_analysis:
+    enabled: true                           # Tính tương quan giữa chỉ số lý thuyết (FLOPs/Params) và đo thực tế (Latency/RAM)
+    metrics:                                # Các chỉ số tương quan phi tham số chuẩn cho đánh giá xếp hạng kiến trúc
+      - "spearman"                          # Hệ số tương quan hạng Spearman (rho)
+      - "kendall"                           # Hệ số tương quan hạng Kendall (tau)
+    pairs:                                  # Các cặp chỉ số đối chiếu cho Experiment 02 & Experiment 03
+      - ["flops", "latency_mean_ms"]
+      - ["flops", "latency_p95_ms"]
+      - ["params", "peak_ram_mb"]
+      - ["params", "model_size_mb"]
+      - ["params", "latency_p95_ms"]
+  pareto_quality_metrics:                   # Chỉ số đánh giá chất lượng tập nghiệm Pareto Front trong pareto_analysis.py
+    - "hypervolume"
+    - "igd"
+  output_dir: "results/optimization"        # Thư mục lưu Pareto Front, bảng so sánh tương quan và cấu hình subnet được chọn

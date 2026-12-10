@@ -1,0 +1,97 @@
+# ==============================================================================
+# Cấu hình phần cứng, quy trình đo hiệu năng (profiling) và kịch bản ràng buộc Edge
+# Liên kết trực tiếp với configs/optimization_config.yaml và measurement/benchmark.py
+# ==============================================================================
+
+profiling:
+  runtime: "onnxruntime"                    # Engine suy luận chuẩn trên tất cả môi trường Edge (không phụ thuộc PyTorch)
+  execution_providers:                      # Backend thực thi (chỉ dùng CPU để đo thực tế thiết bị biên không GPU)
+    - "CPUExecutionProvider"
+  batch_size: 1                             # Cố định batch_size = 1 (khớp onnx_export) mô phỏng suy luận luồng thời gian thực
+  warmup_runs: 20                           # Số lượt chạy làm nóng (warm-up) ổn định CPU cache & đồ thị ONNX trước khi bấm giờ
+  measure_runs: 100                         # Số lượt chạy đo chính thức để tính phân phối độ trễ (mean, p95, p99) ổn định
+  cooldown_sec: 0.5                         # Thời gian nghỉ (giây) giữa các mô hình để giảm hiện tượng thermal throttling trên điện thoại
+  onnx_intra_op_threads: 1                  # Số luồng song song trong 1 toán tử (mặc định toàn cục; thiết bị cụ thể có thể ghi đè)
+  onnx_inter_op_threads: 1                  # Số luồng song song giữa các toán tử (giữ = 1 tránh overhead chuyển ngữ cảnh với batch=1)
+  graph_optimization_level: "ORT_ENABLE_ALL" # Mức tối ưu đồ thị cao nhất của ONNX Runtime
+  memory_sampling_interval_ms: 10           # Chu kỳ lấy mẫu RAM (ms) bằng psutil để bắt chính xác đỉnh peak_ram_mb
+  output_dir: "results/hardware_profiles"   # Thư mục lưu kết quả đo phần cứng dạng CSV/JSON
+  metrics:                                  # Danh sách chỉ số chuẩn thu thập bởi module measurement/
+    - "latency_mean_ms"                     # Độ trễ trung bình 1 lượt suy luận (ms)
+    - "latency_p95_ms"                      # Độ trễ phân vị thứ 95 (ms) - đánh giá cam kết thời gian thực trên Edge
+    - "latency_p99_ms"                      # Độ trễ phân vị thứ 99 (ms) - đánh giá độ ổn định đuôi trễ (tail latency)
+    - "peak_ram_mb"                         # Mức tiêu thụ RAM cực đại (RSS, MB) trong quá trình suy luận
+    - "model_size_mb"                       # Dung lượng file mô hình .onnx trên ổ cứng (MB)
+    - "cpu_percent"                         # Tỷ lệ sử dụng CPU trung bình (%) trong lúc đo
+    - "energy_mj"                           # Năng lượng tiêu thụ mỗi lượt suy luận (mJ, ghi null nếu energy_enabled: false)
+
+devices:
+  default_device: "docker_x86"              # Thiết bị mặc định khi chạy profiling/tối ưu hóa nếu không truyền tham số CLI
+
+  docker_x86:
+    display_name: "Docker Edge Simulator (x86_64 CPU-limited)"
+    arch: "x86_64"                          # Kiến trúc CPU mô phỏng biên trên máy chủ/laptop qua Docker cgroups
+    environment: "docker"                   # Môi trường container cô lập tài nguyên (--cpus, --memory)
+    optional: false                         # Thiết bị bắt buộc cho thực nghiệm tái lập và CI cục bộ
+    cpu_cores_limit: 2                      # Giới hạn CPU container (1–2 cores, vd: docker run --cpus=2)
+    ram_limit_mb: 512                       # Giới hạn RAM container (MB; có thể siết xuống 256MB cho bài test khắc nghiệt)
+    onnx_intra_op_threads: 2                # Khớp số nhân CPU được cấp phát cho container
+    onnx_inter_op_threads: 1                # Giữ 1 luồng tuần tự tối ưu cho suy luận batch_size = 1
+    cooldown_sec: 0.2                       # Máy tính có tản nhiệt chủ động nên chỉ cần nghỉ ngắn 0.2s
+    energy_enabled: false                   # Tắt đo năng lượng vì Docker x86 không có cảm biến công suất phần cứng trực tiếp
+    energy_source: null                     # Không có nguồn đọc công suất
+
+  android_arm_termux:
+    display_name: "Android Smartphone Edge (ARM64 Termux + proot-distro)"
+    arch: "aarch64"                         # Kiến trúc ARM 64-bit thực tế trên điện thoại Android
+    environment: "termux_proot_linux"       # Chạy qua proot-distro Linux trong Termux để tương thích hoàn toàn bánh xe onnxruntime ARM64
+    proot_distro: "ubuntu"                  # Bản phân phối Linux chạy trong proot-distro
+    optional: false                         # Thiết bị biên ARM thực tế trọng tâm cho Experiment 04
+    cpu_cores_limit: 2                      # Giới hạn thực thi 1–2 nhân hiệu năng để tránh biến động lịch trình big.LITTLE
+    ram_limit_mb: 512                       # Ngân sách RAM mục tiêu cho tiến trình suy luận trên di động
+    onnx_intra_op_threads: 1                # Dùng 1 luồng ổn định trên ARM di động, tránh nhảy nhân & giảm sinh nhiệt
+    onnx_inter_op_threads: 1                # Tuần tự cho batch_size = 1
+    cooldown_sec: 0.5                       # Nghỉ 0.5s giữa các lần đo để tránh thermal throttling (tụt xung CPU)
+    energy_enabled: false                   # Tắt đo năng lượng vì Android không root hạn chế tần số cập nhật sysfs pin
+    energy_source: null
+
+  rpi5_edge:
+    display_name: "Raspberry Pi 5 Edge Node (ARM64 Linux)"
+    arch: "aarch64"                         # Kiến trúc ARM Cortex-A76 64-bit trên Raspberry Pi 5
+    environment: "native_linux"             # Chạy trực tiếp trên Raspberry Pi OS 64-bit
+    optional: true                          # Đánh dấu tùy chọn: chỉ kích hoạt khi có phần cứng Raspberry Pi 5 thực tế
+    cpu_cores_limit: 4                      # Tối đa 4 nhân vật lý trên RPi5
+    ram_limit_mb: 1024                      # Ngân sách RAM cho node biên Raspberry Pi 5
+    onnx_intra_op_threads: 2                # Dùng 2 luồng cân bằng tốc độ suy luận và công suất tiêu thụ
+    onnx_inter_op_threads: 1                # Tuần tự cho batch_size = 1
+    cooldown_sec: 0.5                       # Nghỉ 0.5s ổn định nhiệt độ SoC
+    energy_enabled: true                    # Bật đo năng lượng phần cứng (tính energy_mj) trên Raspberry Pi 5
+    energy_source: "pmic_read_adc"          # Đọc dòng/áp trực tiếp từ PMIC (vcgencmd pmic_read_adc) hoặc cảm biến ngoài INA219
+
+constraint_profiles:
+  # 3 kịch bản triển khai chuẩn dùng chung cho tối ưu hóa (optimization_config.yaml) và Streamlit Demo (app/streamlit_app.py)
+  # Thứ tự objective_weights tương ứng chính xác 3 mục tiêu minimize: [1 - f1_score, latency_ms, peak_ram_mb]
+
+  ultra_light:
+    description: "Ưu tiên độ trễ cực thấp và RAM siêu nhẹ cho thiết bị Edge tài nguyên rất hạn chế"
+    max_latency_ms: 5.0                     # Ngưỡng độ trễ tối đa cho phép (ms)
+    max_peak_ram_mb: 64.0                   # Ngưỡng RAM cực đại cho phép (MB)
+    max_model_size_mb: 0.5                  # Ngưỡng kích thước file ONNX tối đa (MB)
+    min_f1_score: 0.75                      # Ngưỡng F1 tối thiểu chấp nhận được để tránh chọn mô hình quá yếu
+    objective_weights: [0.25, 0.45, 0.30]   # Ưu tiên mạnh độ trễ (45%) và RAM (30%)
+
+  balanced:
+    description: "Cân bằng giữa chất lượng phát hiện bất thường (F1) và chi phí tài nguyên phần cứng"
+    max_latency_ms: 15.0                    # Ngưỡng độ trễ tối đa cho phép (ms)
+    max_peak_ram_mb: 128.0                  # Ngưỡng RAM cực đại cho phép (MB)
+    max_model_size_mb: 2.0                  # Ngưỡng kích thước file ONNX tối đa (MB)
+    min_f1_score: 0.82                      # Ngưỡng F1 tối thiểu cho kịch bản cân bằng
+    objective_weights: [0.45, 0.30, 0.25]   # Cân bằng giữa chất lượng phát hiện (45%) và phần cứng (55%)
+
+  high_accuracy:
+    description: "Ưu tiên tối đa hóa F1 trong giới hạn phần cứng cho phép của thiết bị Edge"
+    max_latency_ms: 30.0                    # Ngưỡng độ trễ nới rộng hơn nhưng vẫn đáp ứng thời gian thực (ms)
+    max_peak_ram_mb: 256.0                  # Ngưỡng RAM tối đa nằm gọn trong giới hạn container/Edge (MB)
+    max_model_size_mb: 5.0                  # Ngưỡng kích thước file ONNX tối đa (MB)
+    min_f1_score: 0.85                      # Yêu cầu F1 cao cho kịch bản giám sát trọng yếu
+    objective_weights: [0.70, 0.15, 0.15]   # Ưu tiên tối đa độ chính xác (70%) trong biên phần cứng
