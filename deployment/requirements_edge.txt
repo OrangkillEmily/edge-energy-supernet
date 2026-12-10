@@ -1,0 +1,22 @@
+# ==============================================================================
+# Edge Profiling & Inference Dependencies (Docker x86 / Android ARM / RPi 5)
+# Chỉ cài các thư viện tối thiểu để chạy measurement/ và deployment/edge_inference.py
+# ==============================================================================
+numpy>=1.26.0,<2.0.0
+onnxruntime>=1.17.0
+psutil>=5.9.8
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# ------------------------------------------------------------------------------
+# HƯỚNG DẪN CÀI ĐẶT THEO NỀN TẢNG:
+# 1. Docker x86 (Linux) hoặc Raspberry Pi 5 (64-bit OS):
+#    pip install --no-cache-dir -r deployment/requirements_edge.txt
+#
+# 2. Android Termux (ARM64):
+#    Lưu ý: Termux thuần dùng thư viện C của Android (Bionic) nên pip install
+#    onnxruntime trực tiếp thường lỗi build từ mã nguồn.
+#    -> Khuyên dùng: Chạy Ubuntu nhẹ qua `proot-distro` trong Termux rồi cài
+#       bình thường bằng `pip install -r deployment/requirements_edge.txt`
+#       (sẽ tải được wheel aarch64 dựng sẵn, cực nhanh và đúng chuẩn Linux).
+# ------------------------------------------------------------------------------
