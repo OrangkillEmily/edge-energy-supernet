@@ -1,0 +1,44 @@
+========== NUMERICAL FEATURES ==========
+
+========== METER READING DESCRIPTIVE STATISTICS ==========
+Count: 1,641,841
+Mean: 179.901838
+Median: 84.100000
+Mode (up to 5): [1.0]
+Standard deviation: 395.912909
+Variance: 156747.031685
+Minimum: 0.000000
+Q1 (25%): 30.000000
+Q2 (50%): 84.100000
+Q3 (75%): 199.000000
+Maximum: 6596.890000
+Skewness: 9.149682
+Kurtosis: 109.059263
+
+
+========== DATETIME FEATURES ==========
+
+========== DATETIME FEATURES ==========
+Total records: 1,749,494
+Valid timestamps: 1,749,494
+Invalid/missing timestamps: 0
+Unique timestamps: 8,784
+Earliest timestamp: 2016-01-01 00:00:00
+Latest timestamp: 2016-12-31 23:00:00
+Time range: 365 days 23:00:00
+
+Record counts by month:
+timestamp
+2016-01    148117
+2016-02    138449
+2016-03    147834
+2016-04    143383
+2016-05    148309
+2016-06    143953
+2016-07    148141
+2016-08    147936
+2016-09    143556
+2016-10    147911
+2016-11    143787
+2016-12    148118
+Freq: M

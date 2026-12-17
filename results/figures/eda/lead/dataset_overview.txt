@@ -1,0 +1,57 @@
+========== DATASET OVERVIEW ==========
+
+Number of rows: 1,749,494
+
+Number of columns: 4
+
+Columns: ['building_id', 'timestamp', 'meter_reading', 'anomaly']
+
+
+========== FIRST 10 ROWS ==========
+
+ building_id  timestamp  meter_reading  anomaly
+           1 2016-01-01            NaN        0
+          32 2016-01-01            NaN        0
+          41 2016-01-01            NaN        0
+          55 2016-01-01            NaN        0
+          69 2016-01-01            NaN        0
+          79 2016-01-01            NaN        0
+          82 2016-01-01            NaN        0
+          91 2016-01-01            NaN        0
+         107 2016-01-01        175.184        1
+         108 2016-01-01            NaN        0
+
+
+========== DATA TYPES ==========
+
+building_id               int64
+timestamp        datetime64[us]
+meter_reading           float64
+anomaly                   int64
+
+
+========== MEMORY USAGE ==========
+
+53.39 MB
+
+
+========== STATISTICAL SUMMARY ==========
+
+        building_id                   timestamp  meter_reading       anomaly
+count  1.749494e+06                     1749494   1.641841e+06  1.749494e+06
+mean   7.908894e+02  2016-07-02 00:33:22.979376   1.799018e+02  2.131816e-02
+min    1.000000e+00         2016-01-01 00:00:00   0.000000e+00  0.000000e+00
+25%    3.450000e+02         2016-04-01 14:00:00   3.000000e+01  0.000000e+00
+50%    8.960000e+02         2016-07-01 23:00:00   8.410000e+01  0.000000e+00
+75%    1.147000e+03         2016-10-01 12:00:00   1.990000e+02  0.000000e+00
+max    1.353000e+03         2016-12-31 23:00:00   6.596890e+03  1.000000e+00
+std    4.118085e+02                         NaN   3.959129e+02  1.444428e-01
+
+
+========== DATASET TIME COVERAGE ==========
+
+Earliest timestamp: 2016-01-01 00:00:00
+
+Latest timestamp: 2016-12-31 23:00:00
+
+Unique timestamps: 8,784
