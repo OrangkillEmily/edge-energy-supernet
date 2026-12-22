@@ -1,0 +1,1486 @@
+file,scenario,feature,count,iqr_outliers,z_score_abs_gt_3,physical_limit_check
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,msg_size,119478,9949,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,value,113357,34126,4352,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_sec,119478,20,221,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_sec_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_sec,119478,240,240,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_sec_msg_sent,119478,23239,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_sec,119478,151,382,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_sec_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_sec,119478,191,783,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_sec_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_sec,119478,25,217,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_sec_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_30sec,119478,1872,667,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_30sec_msg_sent,119478,14312,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_30sec,119478,1663,1051,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_30sec_msg_sent,119478,2250,2250,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_30sec,119478,2259,985,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_30sec_msg_sent,119478,16466,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_30sec,119478,3820,824,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_30sec_msg_sent,119478,14024,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_30sec,119478,1122,1122,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_30sec_msg_sent,119478,8288,8288,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_min,119478,2036,1294,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_min_msg_sent,119478,13191,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_min,119478,1876,1167,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_min_msg_sent,119478,1608,1608,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_min,119478,2911,783,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_min_msg_sent,119478,14454,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_min,119478,1633,1331,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_min_msg_sent,119478,13466,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_min,119478,1065,1065,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_min_msg_sent,119478,7204,7204,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_5min,119478,2571,938,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_5min_msg_sent,119478,10850,10850,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_5min,119478,1514,938,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_5min_msg_sent,119478,37,37,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_5min,119478,4489,861,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_5min_msg_sent,119478,9349,9349,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_5min,119478,3108,1216,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_5min_msg_sent,119478,12540,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_5min,119478,4935,1146,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_5min_msg_sent,119478,5632,5632,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_15min,119478,2584,1811,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_15min_msg_sent,119478,8847,8847,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_15min,119478,1001,1001,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_15min_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_15min,119478,4516,1001,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_15min_msg_sent,119478,7432,7432,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_15min,119478,3186,1811,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_15min_msg_sent,119478,11944,11944,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_15min,119478,5104,2584,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_15min_msg_sent,119478,4764,4764,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_30min,119478,4026,2889,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_30min_msg_sent,119478,6057,6057,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_30min,119478,2889,2889,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_30min_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_30min,119478,4026,2889,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_30min_msg_sent,119478,5966,5966,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_30min,119478,2889,1484,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_30min_msg_sent,119478,11080,11080,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_30min,119478,4026,2889,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_30min_msg_sent,119478,3880,3880,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_hour,119478,4573,2480,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_hour_msg_sent,119478,3846,3846,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_hour,119478,2480,2480,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_hour_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_hour,119478,4573,2480,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_hour_msg_sent,119478,4894,4894,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_hour,119478,4573,2480,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_hour_msg_sent,119478,10160,10160,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_hour,119478,4573,2480,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_hours_msg_sent,119478,2856,2856,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_6hours_msg_sent,119478,312,312,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_6hours_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_6hours_sent,119478,582,582,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_6hours_sent,119478,8112,8112,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_6hours_sent,119478,312,312,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_12hours_sent,119478,312,312,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_12hours_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_12hours_sent,119478,582,582,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_12hours_sent,119478,8112,8112,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_12hours_sent,119478,312,312,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_3hours,119478,4575,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_3hours_msg_sent,119478,792,792,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_3hour,119478,4575,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_3hours_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_3hour,119478,8371,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_3hours_msg_sent,119478,2000,2000,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_3hour,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_3hours_msg_sent,119478,8496,8496,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_3hour,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_3hours_msg_sent,119478,792,792,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_9hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_9hours_msg_sent,119478,216,216,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_9hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_9hours_msg_sent,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_9hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_9hours_msg_sent,119478,216,216,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_9hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_9hours_msg_sent,119478,8112,8112,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_9hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_9hours_msg_sent,119478,216,216,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_6hours_send,119478,312,312,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_6hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_6hours,119478,10326,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_6hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_6hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent0_12hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent1_12hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent2_12hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent3_12hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/15m_2012_50p.csv,communication_behavior,agent4_12hours,119478,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,msg_size,160887,15401,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,value,155527,48338,6716,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_sec,160887,81,646,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_sec_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_sec,160887,34,53,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_sec_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_sec,160887,99,366,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_sec_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_sec,160887,362,573,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_sec_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_sec,160887,62,245,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_sec_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_30sec,160887,2569,1421,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_30sec_msg_sent,160887,36407,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_30sec,160887,10369,1690,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_30sec_msg_sent,160887,8133,8133,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_30sec,160887,2997,1616,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_30sec_msg_sent,160887,37477,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_30sec,160887,2056,2056,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_30sec_msg_sent,160887,35899,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_30sec,160887,3678,1916,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_30sec_msg_sent,160887,36907,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_min,160887,4431,1679,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_min_msg_sent,160887,33078,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_min,160887,3415,2500,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_min_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_min,160887,5569,2097,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_min_msg_sent,160887,33937,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_min,160887,6497,2145,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_min_msg_sent,160887,32452,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_min,160887,7409,2037,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_min_msg_sent,160887,33296,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_5min,160887,2792,1780,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_5min_msg_sent,160887,26327,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_5min,160887,2627,1221,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_5min_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_5min,160887,5304,2150,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_5min_msg_sent,160887,26277,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_5min,160887,5052,1766,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_5min_msg_sent,160887,26014,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_5min,160887,8549,2131,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_5min_msg_sent,160887,26134,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_15min,160887,2219,2219,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_15min_msg_sent,160887,21891,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_15min,160887,1220,1220,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_15min_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_15min,160887,8015,3101,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_15min_msg_sent,160887,21864,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_15min,160887,4362,2219,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_15min_msg_sent,160887,21814,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_15min,160887,3860,3101,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_15min_msg_sent,160887,21840,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_30min,160887,1437,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_30min_msg_sent,160887,17696,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_30min,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_30min_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_30min,160887,2698,1437,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_30min_msg_sent,160887,17635,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_30min,160887,1437,1437,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_30min_msg_sent,160887,17640,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_30min,160887,2555,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_30min_msg_sent,160887,17727,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_hour_msg_sent,160887,12238,12238,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_hour,160887,0,1668,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_hour_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_hour_msg_sent,160887,12238,12238,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_hour_msg_sent,160887,12379,12379,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_hours_msg_sent,160887,12379,12379,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_6hours_msg_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_6hours_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_6hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_6hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_6hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_12hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_12hours_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_12hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_12hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_12hours_sent,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_3hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_3hours_msg_sent,160887,3600,3600,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_3hour,160887,4066,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_3hours_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_3hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_3hours_msg_sent,160887,3600,3600,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_3hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_3hours_msg_sent,160887,3859,3859,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_3hour,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_3hours_msg_sent,160887,3859,3859,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_9hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_9hours_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_9hours,160887,1042,259,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_9hours_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_9hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_9hours_msg_sent,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_9hours,160887,259,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_9hours_msg_sent,160887,259,259,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_9hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_9hours_msg_sent,160887,259,259,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_6hours_send,160887,720,720,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_6hours,160887,240,240,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_6hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_6hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_6hours,160887,7150,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent0_12hours,160887,21234,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent1_12hours,160887,986,986,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent2_12hours,160887,10928,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent3_12hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in communication behavior/1m_8996_50p.csv,communication_behavior,agent4_12hours,160887,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,msg_size,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,value,193089,24531,257,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,actual_flex,193089,24476,255,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,max,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,min,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,is_below_flex,193089,21675,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,is_below_max,193089,24046,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_sec,193089,1025,1025,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_sec_msg_sent,193089,31635,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_sec,193089,530,530,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_sec_msg_sent,193089,25916,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_sec,193089,0,184,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_sec_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_sec,193089,13537,8504,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_sec_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_sec,193089,5621,2627,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_sec_msg_sent,193089,47477,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_30sec,193089,2189,2189,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_30sec_msg_sent,193089,592,592,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_30sec,193089,6261,1957,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_30sec_msg_sent,193089,659,659,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_30sec,193089,7926,2125,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_30sec_msg_sent,193089,7986,7986,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_30sec,193089,10617,4173,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_30sec_msg_sent,193089,47877,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_30sec,193089,8619,2964,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_30sec_msg_sent,193089,4524,4524,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_min,193089,5146,1899,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_min_msg_sent,193089,453,453,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_min,193089,2374,2374,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_min_msg_sent,193089,34,34,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_min,193089,1628,2592,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_min_msg_sent,193089,1141,1141,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_min,193089,10309,4833,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_min_msg_sent,193089,41934,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_min,193089,6212,2811,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_min_msg_sent,193089,3783,3783,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_15min,193089,7991,4412,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_15min_msg_sent,193089,13,13,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_15min,193089,4441,2759,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_15min_msg_sent,193089,2,2,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_15min,193089,3644,885,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_15min_msg_sent,193089,184,184,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_15min,193089,11681,5332,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_15min_msg_sent,193089,14255,14255,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_15min,193089,8484,2912,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_15min_msg_sent,193089,73,73,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_30min,193089,4112,1580,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_30min_msg_sent,193089,13,13,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_30min,193089,1294,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_30min_msg_sent,193089,2,2,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_30min,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_30min_msg_sent,193089,106,106,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_30min,193089,7935,5806,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_30min_msg_sent,193089,11780,11780,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_30min,193089,5262,1580,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_30min_msg_sent,193089,45,45,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_hour,193089,2744,2744,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_hour_msg_sent,193089,13,13,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_hour,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_hour_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_hour,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_hour_msg_sent,193089,104,104,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_hour,193089,6880,4957,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_hour_msg_sent,193089,8758,8758,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_hour,193089,2744,2744,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_hour_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_4hours,193089,4794,404,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent0_4hours_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_4hour,193089,8609,879,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent1_4hours_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_4hour,193089,143,404,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent2_4hours_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_4hour,193089,11355,7061,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent3_4hours_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_4hour,193089,879,0,not available; source thresholds/codebook absent
+Anomalies in the values/500_p.csv,value_anomalies,agent4_4hours_msg_sent,193089,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,msg_size,101008,24068,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,value,101008,24397,4473,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,actual_flex,101008,24397,4473,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,max,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,min,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,is_below_flex,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,is_below_max,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_sec,101008,124,566,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_sec_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_sec,101008,78,288,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_sec_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_sec,101008,571,571,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_sec_msg_sent,101008,18878,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_sec,101008,292,830,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_sec_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_sec,101008,1119,324,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_sec_msg_sent,101008,17477,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_30sec,101008,1787,1255,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_30sec_msg_sent,101008,7518,7518,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_30sec,101008,3467,1035,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_30sec_msg_sent,101008,7006,7006,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_30sec,101008,2447,1202,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_30sec_msg_sent,101008,871,871,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_30sec,101008,4683,1620,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_30sec_msg_sent,101008,1301,1301,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_30sec,101008,3611,1332,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_30sec_msg_sent,101008,601,601,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_min,101008,3716,1458,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_min_msg_sent,101008,5751,5751,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_min,101008,3750,989,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_min_msg_sent,101008,5616,5616,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_min,101008,2365,1730,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_min_msg_sent,101008,479,479,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_min,101008,3395,1526,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_min_msg_sent,101008,895,895,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_min,101008,3294,1465,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_min_msg_sent,101008,390,390,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_5min,101008,4124,2059,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_5min_msg_sent,101008,3271,3271,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_5min,101008,3285,1194,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_5min_msg_sent,101008,3501,3501,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_5min,101008,3592,2111,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_5min_msg_sent,101008,261,261,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_5min,101008,4262,1838,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_5min_msg_sent,101008,283,283,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_5min,101008,6332,1177,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_5min_msg_sent,101008,61,61,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_15min,101008,1592,837,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_15min_msg_sent,101008,1796,1796,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_15min,101008,2460,879,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_15min_msg_sent,101008,1752,1752,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_15min,101008,5330,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_15min_msg_sent,101008,163,163,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_15min,101008,5329,782,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_15min_msg_sent,101008,187,187,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_15min,101008,6813,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_15min_msg_sent,101008,45,45,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_30min,101008,2595,1532,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_30min_msg_sent,101008,1154,1154,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_30min,101008,1532,1532,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_30min_msg_sent,101008,1253,1253,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_30min,101008,1532,1532,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_30min_msg_sent,101008,120,120,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_30min,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_30min_msg_sent,101008,144,144,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_30min,101008,1532,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_30min_msg_sent,101008,18,18,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_hour,101008,2281,2281,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_hour_msg_sent,101008,866,866,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_hour_msg_sent,101008,799,799,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_hour_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_hour_msg_sent,101008,24,24,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,corret_timespan,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_6hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_6hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_6hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_6hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_6hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_12hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_12hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_12hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_12hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_12hours_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_3hours,101008,4516,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_3hours_msg_sent,101008,88,88,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_3hour,101008,4315,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_3hours_msg_sent,101008,195,195,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_3hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_3hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_3hour,101008,4516,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_3hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_3hour,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_3hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_9hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_9hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_9hours,101008,6525,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_9hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_9hours,101008,6525,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_9hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_9hours,101008,6525,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_9hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_9hours,101008,6525,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_9hours_msg_sent,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_6hours_send,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_6hours,101008,5306,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_6hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_6hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_6hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent0_12hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent1_12hours,101008,6689,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent2_12hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent3_12hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_0.csv,normal,agent4_12hours,101008,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,msg_size,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,value,60400,18167,1999,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,actual_flex,60400,18167,1999,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,max,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,min,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,is_below_flex,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,is_below_max,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,corret_timespan,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_sec,60400,351,351,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_sec_msg_sent,60400,10394,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_sec,60400,107,236,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_sec_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_sec,60400,295,295,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_sec_msg_sent,60400,13895,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_sec,60400,239,239,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_sec_msg_sent,60400,11722,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_sec,60400,506,506,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_sec_msg_sent,60400,9780,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_30sec,60400,481,481,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_30sec_msg_sent,60400,591,591,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_30sec,60400,783,402,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_30sec_msg_sent,60400,4937,4937,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_30sec,60400,1053,565,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_30sec_msg_sent,60400,907,907,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_30sec,60400,1906,522,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_30sec_msg_sent,60400,1646,1646,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_30sec,60400,3121,810,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_30sec_msg_sent,60400,412,412,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_min,60400,758,445,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_min_msg_sent,60400,223,223,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_min,60400,686,422,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_min_msg_sent,60400,4038,4038,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_min,60400,1038,455,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_min_msg_sent,60400,631,631,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_min,60400,353,550,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_min_msg_sent,60400,1452,1452,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_min,60400,1437,460,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_min_msg_sent,60400,291,291,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_5min,60400,854,277,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_5min_msg_sent,60400,27,27,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_5min,60400,1363,415,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_5min_msg_sent,60400,1822,1822,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_5min,60400,3433,869,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_5min_msg_sent,60400,194,194,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_5min,60400,3113,869,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_5min_msg_sent,60400,331,331,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_5min,60400,2320,869,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_5min_msg_sent,60400,54,54,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_15min,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_15min_msg_sent,60400,27,27,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_15min,60400,947,947,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_15min_msg_sent,60400,1136,1136,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_15min,60400,2616,1925,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_15min_msg_sent,60400,74,74,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_15min,60400,1925,978,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_15min_msg_sent,60400,15,15,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_15min,60400,1925,1925,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_15min_msg_sent,60400,7,7,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_30min,60400,1570,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_30min_msg_sent,60400,13,13,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_30min,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_30min_msg_sent,60400,1085,1085,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_30min,60400,1570,1570,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_30min_msg_sent,60400,32,32,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_30min,60400,1570,1570,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_30min_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_30min,60400,1570,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_30min_msg_sent,60400,7,7,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_hour_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_hour_msg_sent,60400,962,962,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_hour,60400,2103,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_hour_msg_sent,60400,32,32,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_hour,60400,2103,2103,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_hour_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_hours_msg_sent,60400,7,7,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_6hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_6hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_6hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_6hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_6hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_12hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_12hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_12hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_12hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_12hours_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_3hours,60400,3813,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_3hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_3hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_3hours_msg_sent,60400,257,257,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_3hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_3hours_msg_sent,60400,11,11,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_3hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_3hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_3hour,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_3hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_9hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_9hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_9hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_9hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_9hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_9hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_9hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_9hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_9hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_9hours_msg_sent,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_6hours_send,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_6hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_6hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_6hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_6hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent0_12hours,60400,7671,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent1_12hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent2_12hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent3_12hours,60400,7671,0,not available; source thresholds/codebook absent
+Normal data/data_1.csv,normal,agent4_12hours,60400,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,msg_size,98116,19265,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,value,98116,23449,3944,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,actual_flex,98116,23449,3944,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,max,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,min,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,is_below_flex,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,is_below_max,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_sec,98116,835,382,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_sec_msg_sent,98116,21124,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_sec,98116,34,947,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_sec_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_sec,98116,8918,1247,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_sec_msg_sent,98116,9878,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_sec,98116,127,553,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_sec_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_sec,98116,186,656,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_sec_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_30sec,98116,2759,1280,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_30sec_msg_sent,98116,848,848,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_30sec,98116,5763,1314,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_30sec_msg_sent,98116,8022,8022,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_30sec,98116,1291,1041,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_30sec_msg_sent,98116,116,116,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_30sec,98116,2071,622,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_30sec_msg_sent,98116,5830,5830,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_30sec,98116,4675,1697,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_30sec_msg_sent,98116,7824,7824,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_min,98116,2779,1461,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_min_msg_sent,98116,603,603,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_min,98116,2448,1415,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_min_msg_sent,98116,6856,6856,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_min,98116,1809,1332,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_min_msg_sent,98116,10,10,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_min,98116,2226,650,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_min_msg_sent,98116,5380,5380,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_min,98116,2466,1408,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_min_msg_sent,98116,7031,7031,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_5min,98116,1133,857,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_5min_msg_sent,98116,58,58,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_5min,98116,738,738,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_5min_msg_sent,98116,4507,4507,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_5min,98116,1384,857,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_5min_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_5min,98116,433,433,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_5min_msg_sent,98116,4102,4102,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_5min,98116,3338,1107,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_5min_msg_sent,98116,5628,5628,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_15min,98116,1131,1131,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_15min_msg_sent,98116,18,18,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_15min,98116,1820,689,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_15min_msg_sent,98116,3132,3132,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_15min,98116,1131,1131,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_15min_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_15min,98116,1131,1131,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_15min_msg_sent,98116,3010,3010,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_15min,98116,2509,1131,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_15min_msg_sent,98116,4906,4906,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_30min,98116,1646,1646,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_30min_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_30min,98116,1646,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_30min_msg_sent,98116,1774,1774,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_30min,98116,1646,1646,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_30min_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_30min,98116,1646,1646,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_30min_msg_sent,98116,1891,1891,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_30min,98116,1646,1646,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_30min_msg_sent,98116,4383,4383,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_hour,98116,2283,2283,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_hour_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_hour,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_hour_msg_sent,98116,979,979,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_hour,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_hour_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_hour,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_hour_msg_sent,98116,979,979,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_hour,98116,2283,2283,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_hours_msg_sent,98116,3771,3771,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,corret_timespan,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_6hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_6hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_6hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_6hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_6hours_sent,98116,901,901,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_12hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_12hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_12hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_12hours_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_12hours_sent,98116,901,901,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_3hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_3hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_3hour,98116,4269,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_3hours_msg_sent,98116,558,558,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_3hour,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_3hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_3hour,98116,4269,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_3hours_msg_sent,98116,558,558,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_3hour,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_3hours_msg_sent,98116,1814,1814,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_9hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_9hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_9hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_9hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_9hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_9hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_9hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_9hours_msg_sent,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_9hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_9hours_msg_sent,98116,273,273,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_6hours_send,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_6hours,98116,6796,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_6hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_6hours,98116,6796,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_6hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent0_12hours,98116,299,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent1_12hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent2_12hours,98116,299,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent3_12hours,98116,8709,0,not available; source thresholds/codebook absent
+Normal data/data_2.csv,normal,agent4_12hours,98116,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,msg_size,113757,18407,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,value,113757,31900,4074,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,actual_flex,113757,31900,4074,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,max,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,min,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,is_below_flex,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,is_below_max,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_sec,113757,458,458,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_sec_msg_sent,113757,23043,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_sec,113757,19,140,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_sec_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_sec,113757,602,602,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_sec_msg_sent,113757,17640,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_sec,113757,548,548,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_sec_msg_sent,113757,24792,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_sec,113757,720,284,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_sec_msg_sent,113757,18967,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_30sec,113757,1966,701,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_30sec_msg_sent,113757,2444,2444,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_30sec,113757,1571,794,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_30sec_msg_sent,113757,11957,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_30sec,113757,1764,917,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_30sec_msg_sent,113757,1311,1311,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_30sec,113757,2233,1808,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_30sec_msg_sent,113757,1346,1346,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_30sec,113757,3223,1368,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_30sec_msg_sent,113757,885,885,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_min,113757,1119,573,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_min_msg_sent,113757,1879,1879,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_min,113757,913,913,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_min_msg_sent,113757,10512,10512,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_min,113757,459,459,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_min_msg_sent,113757,1047,1047,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_min,113757,2320,1216,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_min_msg_sent,113757,670,670,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_min,113757,1217,651,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_min_msg_sent,113757,478,478,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_5min,113757,2187,779,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_5min_msg_sent,113757,1024,1024,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_5min,113757,1329,1066,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_5min_msg_sent,113757,6124,6124,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_5min,113757,1786,987,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_5min_msg_sent,113757,214,214,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_5min,113757,2047,1030,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_5min_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_5min,113757,1925,1395,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_5min_msg_sent,113757,94,94,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_15min,113757,3135,913,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_15min_msg_sent,113757,783,783,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_15min,113757,913,913,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_15min_msg_sent,113757,2958,2958,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_15min,113757,2895,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_15min_msg_sent,113757,142,142,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_15min,113757,2429,913,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_15min_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_15min,113757,2410,1734,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_15min_msg_sent,113757,31,31,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_30min,113757,1600,1600,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_30min_msg_sent,113757,573,573,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_30min,113757,1600,1600,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_30min_msg_sent,113757,1406,1406,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_30min,113757,1600,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_30min_msg_sent,113757,52,52,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_30min,113757,2687,1600,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_30min_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_30min,113757,1600,1600,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_30min_msg_sent,113757,23,23,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_hour_msg_sent,113757,332,332,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_hour_msg_sent,113757,678,678,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_hour_msg_sent,113757,52,52,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_hour_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,corret_timespan,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_6hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_6hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_6hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_6hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_6hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_12hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_12hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_12hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_12hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_12hours_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_3hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_3hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_3hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_3hours_msg_sent,113757,32,32,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_3hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_3hours_msg_sent,113757,32,32,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_3hour,113757,4240,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_3hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_3hour,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_3hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_9hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_9hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_9hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_9hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_9hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_9hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_9hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_9hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_9hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_9hours_msg_sent,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_6hours_send,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_6hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_6hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_6hours,113757,6657,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_6hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent0_12hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent1_12hours,113757,941,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent2_12hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent3_12hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_3.csv,normal,agent4_12hours,113757,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,msg_size,175503,28946,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,value,175503,49591,6815,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,actual_flex,175503,49591,6815,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,max,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,min,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,is_below_flex,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,is_below_max,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_sec,175503,624,624,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_sec_msg_sent,175503,40936,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_sec,175503,18,116,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_sec_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_sec,175503,1267,895,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_sec_msg_sent,175503,42660,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_sec,175503,272,797,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_sec_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_sec,175503,5639,1077,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_sec_msg_sent,175503,18061,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_30sec,175503,6850,2056,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_30sec_msg_sent,175503,6528,6528,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_30sec,175503,3626,2003,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_30sec_msg_sent,175503,14851,14851,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_30sec,175503,2050,2050,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_30sec_msg_sent,175503,5275,5275,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_30sec,175503,5446,2735,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_30sec_msg_sent,175503,2438,2438,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_30sec,175503,3437,2041,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_30sec_msg_sent,175503,185,185,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_min,175503,5113,2504,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_min_msg_sent,175503,5617,5617,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_min,175503,5356,2906,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_min_msg_sent,175503,12383,12383,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_min,175503,5652,2212,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_min_msg_sent,175503,4549,4549,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_min,175503,7169,2753,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_min_msg_sent,175503,1497,1497,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_min,175503,3530,1836,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_min_msg_sent,175503,104,104,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_5min,175503,8335,2558,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_5min_msg_sent,175503,1883,1883,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_5min,175503,5783,2132,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_5min_msg_sent,175503,7224,7224,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_5min,175503,6493,2107,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_5min_msg_sent,175503,2100,2100,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_5min,175503,11525,3588,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_5min_msg_sent,175503,342,342,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_5min,175503,6767,1542,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_5min_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_15min,175503,5239,2700,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_15min_msg_sent,175503,584,584,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_15min,175503,4761,2699,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_15min_msg_sent,175503,4695,4695,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_15min,175503,5059,3605,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_15min_msg_sent,175503,1225,1225,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_15min,175503,6422,3715,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_15min_msg_sent,175503,206,206,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_15min,175503,4434,922,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_15min_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_30min,175503,3834,2620,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_30min_msg_sent,175503,29,29,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_30min,175503,4869,1311,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_30min_msg_sent,175503,2924,2924,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_30min,175503,4820,1366,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_30min_msg_sent,175503,929,929,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_30min,175503,3986,2675,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_30min_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_30min,175503,7371,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_30min_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_hour,175503,6844,6844,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_hour_msg_sent,175503,21,21,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_hour,175503,4720,4720,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_hour_msg_sent,175503,1424,1424,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_hour,175503,4704,2580,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_hour_msg_sent,175503,709,709,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_hour,175503,8464,4704,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_hour_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_hour,175503,4341,2580,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_hours_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,corret_timespan,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_6hours_msg_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_6hours_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_6hours_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_6hours_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_6hours_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_12hours_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_12hours_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_12hours_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_12hours_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_12hours_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_3hours,175503,4879,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_3hours_msg_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_3hour,175503,8287,4879,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_3hours_msg_sent,175503,46,46,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_3hour,175503,4879,4879,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_3hours_msg_sent,175503,46,46,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_3hour,175503,11460,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_3hours_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_3hour,175503,4879,4879,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_3hours_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_9hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_9hours_msg_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_9hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_9hours_msg_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_9hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_9hours_msg_sent,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_9hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_9hours_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_9hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_9hours_msg_sent,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_6hours_send,175503,8,8,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_6hours,175503,10413,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_6hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_6hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_6hours,175503,5556,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent0_12hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent1_12hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent2_12hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent3_12hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_4.csv,normal,agent4_12hours,175503,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,msg_size,135888,10778,6166,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,value,135888,25502,793,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,actual_flex,135888,25502,793,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,max,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,min,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,is_below_flex,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,is_below_max,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_sec,135888,2109,529,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_sec_msg_sent,135888,24310,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_sec,135888,32105,616,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_sec_msg_sent,135888,25294,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_sec,135888,15,114,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_sec_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_sec,135888,60,60,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_sec_msg_sent,135888,31002,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_sec,135888,28202,542,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_sec_msg_sent,135888,23369,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_30sec,135888,5463,2145,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_30sec_msg_sent,135888,489,489,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_30sec,135888,8986,2522,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_30sec_msg_sent,135888,729,729,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_30sec,135888,3389,1932,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_30sec_msg_sent,135888,5832,5832,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_30sec,135888,5946,2437,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_30sec_msg_sent,135888,1835,1835,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_30sec,135888,3942,2468,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_30sec_msg_sent,135888,501,501,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_min,135888,5609,2311,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_min_msg_sent,135888,404,404,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_min,135888,4444,1861,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_min_msg_sent,135888,611,611,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_min,135888,10272,3025,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_min_msg_sent,135888,5561,5561,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_min,135888,4140,1983,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_min_msg_sent,135888,1145,1145,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_min,135888,7188,2892,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_min_msg_sent,135888,434,434,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_5min,135888,5718,2023,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_5min_msg_sent,135888,305,305,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_5min,135888,9923,822,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_5min_msg_sent,135888,452,452,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_5min,135888,14028,2579,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_5min_msg_sent,135888,2335,2335,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_5min,135888,5361,1778,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_5min_msg_sent,135888,86,86,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_5min,135888,6342,2354,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_5min_msg_sent,135888,300,300,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_15min,135888,6408,3206,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_15min_msg_sent,135888,287,287,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_15min,135888,11208,1749,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_15min_msg_sent,135888,392,392,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_15min,135888,14531,3206,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_15min_msg_sent,135888,1053,1053,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_15min,135888,5151,2354,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_15min_msg_sent,135888,33,33,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_15min,135888,9012,3206,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_15min_msg_sent,135888,282,282,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_30min,135888,6698,1082,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_30min_msg_sent,135888,278,278,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_30min,135888,9817,2009,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_30min_msg_sent,135888,383,383,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_30min,135888,10139,2957,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_30min_msg_sent,135888,813,813,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_30min,135888,2026,1082,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_30min_msg_sent,135888,5,5,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_30min,135888,7651,1035,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_30min_msg_sent,135888,273,273,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_hour,135888,9146,1752,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_hour_msg_sent,135888,278,278,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_hour,135888,9658,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_hour_msg_sent,135888,371,371,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_hour,135888,11759,3292,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_hour_msg_sent,135888,786,786,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_hour,135888,8536,1752,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_hour_msg_sent,135888,5,5,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_hour,135888,14148,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_hours_msg_sent,135888,273,273,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,corret_timespan,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_6hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_6hours_sent,135888,93,93,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_6hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_6hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_6hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_12hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_12hours_sent,135888,93,93,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_12hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_12hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_12hours_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_3hours,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_3hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_3hour,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_3hours_msg_sent,135888,93,93,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_3hour,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_3hours_msg_sent,135888,91,91,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_3hour,135888,2979,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_3hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_3hour,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_3hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_9hours,135888,315,34,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_9hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_9hours,135888,1842,34,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_9hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_9hours,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_9hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_9hours,135888,1842,34,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_9hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_9hours,135888,34,34,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_9hours_msg_sent,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_6hours_send,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_6hours,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_6hours,135888,34,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_6hours,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_6hours,135888,0,0,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent0_12hours,135888,1363,1363,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent1_12hours,135888,1363,1363,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent2_12hours,135888,1363,1363,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent3_12hours,135888,1363,1363,not available; source thresholds/codebook absent
+Normal data/data_5.csv,normal,agent4_12hours,135888,1363,1363,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,msg_size,83320,17876,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,value,83320,19558,2878,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,actual_flex,83320,19558,2878,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,max,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,min,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,is_below_flex,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,is_below_max,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_sec,83320,0,13,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_sec_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_sec,83320,0,97,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_sec_msg_sent,83320,18843,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_sec,83320,0,574,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_sec_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_sec,83320,2577,281,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_sec_msg_sent,83320,14361,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_sec,83320,3283,115,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_sec_msg_sent,83320,15956,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_30sec,83320,1087,476,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_30sec_msg_sent,83320,4462,4462,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_30sec,83320,696,500,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_30sec_msg_sent,83320,1393,1393,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_30sec,83320,3149,1030,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_30sec_msg_sent,83320,6819,6819,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_30sec,83320,582,836,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_30sec_msg_sent,83320,579,579,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_30sec,83320,516,516,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_30sec_msg_sent,83320,741,741,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_min,83320,1317,985,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_min_msg_sent,83320,3474,3474,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_min,83320,0,433,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_min_msg_sent,83320,1169,1169,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_min,83320,1710,1159,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_min_msg_sent,83320,5918,5918,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_min,83320,835,835,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_min_msg_sent,83320,304,304,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_min,83320,907,662,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_min_msg_sent,83320,541,541,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_5min,83320,1499,1002,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_5min_msg_sent,83320,1774,1774,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_5min,83320,1777,439,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_5min_msg_sent,83320,897,897,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_5min,83320,4336,1469,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_5min_msg_sent,83320,3474,3474,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_5min,83320,2178,1175,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_5min_msg_sent,83320,37,37,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_5min,83320,2569,458,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_5min_msg_sent,83320,281,281,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_15min,83320,1406,583,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_15min_msg_sent,83320,1157,1157,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_15min,83320,583,583,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_15min_msg_sent,83320,669,669,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_15min,83320,3888,1752,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_15min_msg_sent,83320,1701,1701,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_15min,83320,1725,583,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_15min_msg_sent,83320,16,16,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_15min,83320,2492,990,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_15min_msg_sent,83320,159,159,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_30min,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_30min_msg_sent,83320,608,608,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_30min,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_30min_msg_sent,83320,485,485,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_30min,83320,2702,1291,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_30min_msg_sent,83320,1010,1010,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_30min,83320,789,789,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_30min_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_30min,83320,1513,724,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_30min_msg_sent,83320,151,151,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_hour,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_hour_msg_sent,83320,116,116,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_hour,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_hour_msg_sent,83320,284,284,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_hour,83320,1068,1068,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_hour_msg_sent,83320,471,471,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_hour,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_hour_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_hour,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_hours_msg_sent,83320,70,70,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,corret_timespan,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_6hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_6hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_6hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_6hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_6hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_12hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_12hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_12hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_12hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_12hours_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_3hours,83320,2877,2877,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_3hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_3hour,83320,2877,2877,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_3hours_msg_sent,83320,21,21,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_3hour,83320,2877,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_3hours_msg_sent,83320,177,177,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_3hour,83320,2877,2877,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_3hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_3hour,83320,2877,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_3hours_msg_sent,83320,45,45,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_9hours,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_9hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_9hours,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_9hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_9hours,83320,113,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_9hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_9hours,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_9hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_9hours,83320,4084,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_9hours_msg_sent,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_6hours_send,83320,0,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_6hours,83320,3790,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_6hours,83320,7068,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_6hours,83320,3790,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_6hours,83320,3790,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent0_12hours,83320,0,49,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent1_12hours,83320,6554,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent2_12hours,83320,49,49,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent3_12hours,83320,49,0,not available; source thresholds/codebook absent
+Normal data/data_6.csv,normal,agent4_12hours,83320,5539,49,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,msg_size,97656,21763,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,value,97656,21651,3426,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,actual_flex,97656,21651,3426,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,max,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,is_below_flex,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,is_below_max,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_sec,97656,679,268,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_sec_msg_sent,97656,23962,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_sec,97656,15,73,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_sec_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_sec,97656,1272,743,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_sec_msg_sent,97656,15373,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_sec,97656,442,442,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_sec_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_sec,97656,850,497,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_sec_msg_sent,97656,18796,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_30sec,97656,450,281,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_30sec_msg_sent,97656,4412,4412,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_30sec,97656,232,232,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_30sec_msg_sent,97656,5095,5095,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_30sec,97656,2007,935,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_30sec_msg_sent,97656,568,568,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_30sec,97656,2334,476,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_30sec_msg_sent,97656,1548,1548,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_30sec,97656,1256,929,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_30sec_msg_sent,97656,1097,1097,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_min,97656,737,389,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_min_msg_sent,97656,3526,3526,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_min,97656,219,575,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_min_msg_sent,97656,3333,3333,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_min,97656,1157,376,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_min_msg_sent,97656,195,195,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_min,97656,598,598,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_min_msg_sent,97656,965,965,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_min,97656,1073,961,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_min_msg_sent,97656,665,665,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_5min,97656,725,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_5min_msg_sent,97656,2431,2431,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_5min,97656,554,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_5min_msg_sent,97656,1454,1454,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_5min,97656,1094,1094,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_5min_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_5min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_5min_msg_sent,97656,192,192,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_5min,97656,2312,1094,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_5min_msg_sent,97656,89,89,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_15min,97656,1639,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_15min_msg_sent,97656,1599,1599,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_15min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_15min_msg_sent,97656,1059,1059,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_15min,97656,1625,862,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_15min_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_15min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_15min_msg_sent,97656,70,70,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_15min,97656,3090,862,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_15min_msg_sent,97656,71,71,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_30min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_30min_msg_sent,97656,926,926,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_30min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_30min_msg_sent,97656,769,769,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_30min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_30min_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_30min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_30min_msg_sent,97656,56,56,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_30min,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_30min_msg_sent,97656,18,18,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_hour_msg_sent,97656,270,270,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_hour_msg_sent,97656,324,324,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_hour_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_hour_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_hours_msg_sent,97656,18,18,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,corret_timespan,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_6hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_6hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_6hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_6hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_6hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_12hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_12hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_12hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_12hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_12hours_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_3hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_3hours_msg_sent,97656,22,22,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_3hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_3hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_3hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_3hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_3hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_3hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_3hour,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_3hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_9hours,97656,8209,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_9hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_9hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_9hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_9hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_9hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_9hours,97656,8209,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_9hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_9hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_9hours_msg_sent,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_6hours_send,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_6hours,97656,6947,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_6hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_6hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_6hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent0_12hours,97656,562,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent1_12hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent2_12hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent3_12hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_7.csv,normal,agent4_12hours,97656,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,msg_size,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,value,35513,7456,1503,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,actual_flex,35513,7456,1503,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,max,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,is_below_flex,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,is_below_max,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_sec,35513,28,55,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_sec_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_sec,35513,0,105,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_sec_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_sec,35513,1475,53,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_sec_msg_sent,35513,8062,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_sec,35513,1932,44,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_sec_msg_sent,35513,7154,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_sec,35513,56,143,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_sec_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_30sec,35513,685,388,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_30sec_msg_sent,35513,4981,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_30sec,35513,401,210,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_30sec_msg_sent,35513,3511,3511,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_30sec,35513,1779,450,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_30sec_msg_sent,35513,663,663,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_30sec,35513,259,358,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_30sec_msg_sent,35513,222,222,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_30sec,35513,1332,380,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_30sec_msg_sent,35513,626,626,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_min,35513,607,164,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_min_msg_sent,35513,4456,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_min,35513,144,144,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_min_msg_sent,35513,3191,3191,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_min,35513,699,315,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_min_msg_sent,35513,409,409,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_min,35513,262,400,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_min_msg_sent,35513,131,131,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_min,35513,837,684,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_min_msg_sent,35513,343,343,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_5min,35513,197,197,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_5min_msg_sent,35513,3691,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_5min,35513,355,197,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_5min_msg_sent,35513,2454,2454,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_5min,35513,180,180,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_5min_msg_sent,35513,286,286,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_5min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_5min_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_5min,35513,536,180,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_5min_msg_sent,35513,101,101,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_15min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_15min_msg_sent,35513,2919,2919,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_15min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_15min_msg_sent,35513,1662,1662,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_15min,35513,436,436,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_15min_msg_sent,35513,226,226,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_15min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_15min_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_15min,35513,902,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_15min_msg_sent,35513,76,76,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_30min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_30min_msg_sent,35513,1589,1589,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_30min,35513,724,724,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_30min_msg_sent,35513,634,634,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_30min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_30min_msg_sent,35513,194,194,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_30min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_30min_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_30min,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_30min_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_hour_msg_sent,35513,322,322,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_hour_msg_sent,35513,187,187,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_hour_msg_sent,35513,112,112,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_hour_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_hours_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,corret_timespan,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_6hours_msg_sent,35513,42,42,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_6hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_6hours_sent,35513,42,42,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_6hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_6hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_12hours_sent,35513,42,42,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_12hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_12hours_sent,35513,42,42,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_12hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_12hours_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_3hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_3hours_msg_sent,35513,105,105,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_3hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_3hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_3hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_3hours_msg_sent,35513,105,105,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_3hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_3hours_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_3hour,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_3hours_msg_sent,35513,8,8,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_9hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_9hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_9hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_9hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_9hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_9hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_9hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_9hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_9hours,35513,32,32,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_9hours_msg_sent,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_6hours_send,35513,42,42,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_6hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_6hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_6hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_6hours,35513,0,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent0_12hours,35513,1459,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent1_12hours,35513,481,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent2_12hours,35513,1373,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent3_12hours,35513,2351,0,not available; source thresholds/codebook absent
+Normal data/data_8.csv,normal,agent4_12hours,35513,1373,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,msg_size,141169,68364,7798,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,value,141169,45087,4228,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,actual_flex,141169,45087,4228,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,max,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,min,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,is_below_flex,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,is_below_max,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_sec,141169,873,873,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_sec_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_sec,141169,202,697,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_sec_msg_sent,141169,33061,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_sec,141169,465,465,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_sec_msg_sent,141169,34728,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_sec,141169,41285,1385,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_sec_msg_sent,141169,23436,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_sec,141169,266,429,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_sec_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_30sec,141169,1863,1863,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_30sec_msg_sent,141169,20008,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_30sec,141169,4659,1439,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_30sec_msg_sent,141169,1023,1023,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_30sec,141169,2805,1050,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_30sec_msg_sent,141169,5238,5238,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_30sec,141169,1931,1084,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_30sec_msg_sent,141169,161,161,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_30sec,141169,6426,1732,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_30sec_msg_sent,141169,2307,2307,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_min,141169,5900,2476,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_min_msg_sent,141169,17344,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_min,141169,2734,1767,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_min_msg_sent,141169,601,601,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_min,141169,3194,1766,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_min_msg_sent,141169,4593,4593,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_min,141169,2924,1527,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_min_msg_sent,141169,88,88,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_min,141169,1145,1145,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_min_msg_sent,141169,1250,1250,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_5min,141169,3678,1823,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_5min_msg_sent,141169,6310,6310,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_5min,141169,3416,1512,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_5min_msg_sent,141169,102,102,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_5min,141169,3799,2048,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_5min_msg_sent,141169,548,548,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_5min,141169,3212,2006,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_5min_msg_sent,141169,14,14,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_5min,141169,2476,1383,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_5min_msg_sent,141169,119,119,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_15min,141169,3377,2881,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_15min_msg_sent,141169,1873,1873,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_15min,141169,3141,1657,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_15min_msg_sent,141169,65,65,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_15min,141169,5888,2350,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_15min_msg_sent,141169,220,220,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_15min,141169,4098,2350,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_15min_msg_sent,141169,12,12,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_15min,141169,3638,2134,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_15min_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_30min,141169,7999,3233,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_30min_msg_sent,141169,558,558,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_30min,141169,4961,999,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_30min_msg_sent,141169,10,10,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_30min,141169,8890,3172,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_30min_msg_sent,141169,41,41,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_30min,141169,4232,2187,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_30min_msg_sent,141169,10,10,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_30min,141169,4793,1127,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_30min_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_hour,141169,17975,3579,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_hour_msg_sent,141169,135,135,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_hour,141169,6498,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_hour_msg_sent,141169,8,8,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_hour,141169,14431,5139,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_hour_msg_sent,141169,28,28,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_hour,141169,10772,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_hour_msg_sent,141169,8,8,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_hour,141169,8133,5139,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,corret_timespan,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_6hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_6hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_6hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_6hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_6hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_12hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_12hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_12hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_12hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_12hours_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_3hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_3hours_msg_sent,141169,39,39,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_3hour,141169,5428,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_3hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_3hour,141169,5804,3011,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_3hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_3hour,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_3hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_3hour,141169,5579,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_3hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_9hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_9hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_9hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_9hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_9hours,141169,5255,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_9hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_9hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_9hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_9hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_9hours_msg_sent,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_6hours_send,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_6hours,141169,5151,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_6hours,141169,5151,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_6hours,141169,5151,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_6hours,141169,4573,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent0_12hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent1_12hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent2_12hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent3_12hours,141169,0,0,not available; source thresholds/codebook absent
+Normal data/data_9.csv,normal,agent4_12hours,141169,0,0,not available; source thresholds/codebook absent
+Topology anomalies/agent_added.csv,topology_anomalies,msg_size,1094034,9955,9955,not available; source thresholds/codebook absent
+Topology anomalies/agent_added.csv,topology_anomalies,value,1094034,9120,804,not available; source thresholds/codebook absent
+Topology anomalies/agent_removed.csv,topology_anomalies,msg_size,1113858,33497,33497,not available; source thresholds/codebook absent
+Topology anomalies/agent_removed.csv,topology_anomalies,value,1113858,32069,6129,not available; source thresholds/codebook absent

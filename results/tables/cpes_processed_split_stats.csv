@@ -1,0 +1,6 @@
+split,label,rows
+train,Train (normal only),986682
+train_excluded_anomalies,Train-period anomalies (excluded),74367
+valid,Validation,227367
+test,Test,227368
+unlabeled,Topology (unlabeled),2207892
