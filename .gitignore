@@ -27,7 +27,7 @@ wheels/
 *.egg
 
 # ==========================================
-# 2. Dữ liệu & Trọng số mô hình (Tránh tràn dung lượng Git)
+# 2. Dữ liệu & Trọng số mô hình
 # ==========================================
 data/raw/*
 data/processed/*
@@ -35,6 +35,10 @@ data/windows/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/windows/.gitkeep
+!data/processed/cpes/
+!data/processed/cpes/**
+!data/windows/cpes/
+!data/windows/cpes/**
 
 checkpoints/*
 !checkpoints/.gitkeep
