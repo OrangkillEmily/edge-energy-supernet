@@ -1,0 +1,147 @@
+column,meaning,observed_dtypes,type_group,role,present_in_scenarios
+Unnamed: 0,Definition is not included in the local CSV documentation.,int64,numerical,candidate_feature,topology_anomalies
+actual_flex,Flexibility-related source field; units/definition are not documented locally.,int64,numerical,candidate_feature,normal; value_anomalies
+agent,Agent identifier.,int64,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+agent0_12hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_12hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_15min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_15min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_30min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_30min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_30sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_30sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_3hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_3hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_4hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent0_4hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent0_5min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_5min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_6hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_6hours_send,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_9hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_9hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent0_hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_hour_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent0_sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_12hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_12hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_15min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_15min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_30min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_30min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_30sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_30sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_3hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_3hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_4hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent1_4hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent1_5min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_5min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_6hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_6hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_9hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_9hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent1_hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_hour_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent1_sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_12hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_12hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_15min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_15min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_30min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_30min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_30sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_30sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_3hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_3hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_4hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent2_4hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent2_5min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_5min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_6hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_6hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_9hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_9hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent2_hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_hour_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent2_sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_12hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_12hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_15min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_15min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_30min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_30min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_30sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_30sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_3hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_3hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_4hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent3_4hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent3_5min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_5min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_6hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_6hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_9hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_9hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent3_hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_hour_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent3_sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_12hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_12hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_15min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_15min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_30min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_30min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_30sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_30sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_3hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_3hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_4hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent4_4hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent4_5min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_5min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_6hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_6hours_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_9hours,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_9hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_hour,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_hour_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,value_anomalies
+agent4_hours_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal
+agent4_min,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_min_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_sec,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+agent4_sec_msg_sent,Precomputed agent/window feature. Exact calculation and units require the dataset codebook.,int64,numerical,candidate_feature,communication_behavior; normal; value_anomalies
+anomaly,"Normalized target: 0 normal, 1 anomaly; null when unlabeled.",Int8,target,target,communication_behavior; normal; topology_anomalies; value_anomalies
+anomaly_raw,"Original source target: 1 normal, -1 anomaly.",Int8; int64,target,target,communication_behavior; normal; topology_anomalies; value_anomalies
+corret_timespan,Source field as spelled in the CSV; definition is not documented locally.,int64,numerical,candidate_feature,normal
+date,Source Unix timestamp; values may be seconds or milliseconds.,float64,datetime_or_epoch_timestamp,timestamp,communication_behavior; normal; topology_anomalies; value_anomalies
+datetime,"Source-provided datetime text, where present.",object,datetime_or_epoch_timestamp,timestamp,topology_anomalies
+id,Record identifier.,object,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+is_below_flex,Source-provided indicator; valid domain is not documented locally.,int64,numerical,candidate_feature,normal; value_anomalies
+is_below_max,Source-provided indicator; valid domain is not documented locally.,int64,numerical,candidate_feature,normal; value_anomalies
+label_source,Definition is not included in the local CSV documentation.,object,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+max,Source-provided upper bound; units/definition are not documented locally.,int64,numerical,candidate_feature,normal; value_anomalies
+min,Source-provided lower bound; units/definition are not documented locally.,int64,numerical,candidate_feature,normal; value_anomalies
+msg_size,Message-size field; units are not specified in the local data.,int64,numerical,candidate_feature,communication_behavior; normal; topology_anomalies; value_anomalies
+msg_type,Message-type code; the local data does not include its codebook.,int64,numerical,candidate_feature,communication_behavior; normal; topology_anomalies; value_anomalies
+neighbor,Neighbor/agent identifier.,int64,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+order,Definition is not included in the local CSV documentation.,int64,identifier_or_metadata,identifier_or_metadata,normal
+receiver,Receiver/agent identifier.,float64,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+sender,Sender/agent identifier.,int64,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+source_category,Definition is not included in the local CSV documentation.,object,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+source_file,Definition is not included in the local CSV documentation.,object,identifier_or_metadata,identifier_or_metadata,communication_behavior; normal; topology_anomalies; value_anomalies
+timespan,Source aggregation/window field; exact semantics are undocumented locally.,float64; int64; object,mixed_or_source_dependent,candidate_feature,communication_behavior; normal; topology_anomalies; value_anomalies
+timestamp,Normalized UTC timestamp derived from date.,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,timestamp,communication_behavior; normal; topology_anomalies; value_anomalies
+value,Message or process value; interpretation depends on scenario.,float64; int64,mixed_or_source_dependent,candidate_feature,communication_behavior; normal; topology_anomalies; value_anomalies

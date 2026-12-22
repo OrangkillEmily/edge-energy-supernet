@@ -1,0 +1,46 @@
+file,rows,window_events,candidate_stride_1_windows,assumption
+Anomalies in communication behavior/15m_2012_50p.csv,119478,10,119469,illustrative row-based windows; no duration or horizon implied
+Anomalies in communication behavior/15m_2012_50p.csv,119478,30,119449,illustrative row-based windows; no duration or horizon implied
+Anomalies in communication behavior/15m_2012_50p.csv,119478,50,119429,illustrative row-based windows; no duration or horizon implied
+Anomalies in communication behavior/1m_8996_50p.csv,160887,10,160878,illustrative row-based windows; no duration or horizon implied
+Anomalies in communication behavior/1m_8996_50p.csv,160887,30,160858,illustrative row-based windows; no duration or horizon implied
+Anomalies in communication behavior/1m_8996_50p.csv,160887,50,160838,illustrative row-based windows; no duration or horizon implied
+Anomalies in the values/500_p.csv,193089,10,193080,illustrative row-based windows; no duration or horizon implied
+Anomalies in the values/500_p.csv,193089,30,193060,illustrative row-based windows; no duration or horizon implied
+Anomalies in the values/500_p.csv,193089,50,193040,illustrative row-based windows; no duration or horizon implied
+Normal data/data_0.csv,101008,10,100999,illustrative row-based windows; no duration or horizon implied
+Normal data/data_0.csv,101008,30,100979,illustrative row-based windows; no duration or horizon implied
+Normal data/data_0.csv,101008,50,100959,illustrative row-based windows; no duration or horizon implied
+Normal data/data_1.csv,60400,10,60391,illustrative row-based windows; no duration or horizon implied
+Normal data/data_1.csv,60400,30,60371,illustrative row-based windows; no duration or horizon implied
+Normal data/data_1.csv,60400,50,60351,illustrative row-based windows; no duration or horizon implied
+Normal data/data_2.csv,98116,10,98107,illustrative row-based windows; no duration or horizon implied
+Normal data/data_2.csv,98116,30,98087,illustrative row-based windows; no duration or horizon implied
+Normal data/data_2.csv,98116,50,98067,illustrative row-based windows; no duration or horizon implied
+Normal data/data_3.csv,113757,10,113748,illustrative row-based windows; no duration or horizon implied
+Normal data/data_3.csv,113757,30,113728,illustrative row-based windows; no duration or horizon implied
+Normal data/data_3.csv,113757,50,113708,illustrative row-based windows; no duration or horizon implied
+Normal data/data_4.csv,175503,10,175494,illustrative row-based windows; no duration or horizon implied
+Normal data/data_4.csv,175503,30,175474,illustrative row-based windows; no duration or horizon implied
+Normal data/data_4.csv,175503,50,175454,illustrative row-based windows; no duration or horizon implied
+Normal data/data_5.csv,135888,10,135879,illustrative row-based windows; no duration or horizon implied
+Normal data/data_5.csv,135888,30,135859,illustrative row-based windows; no duration or horizon implied
+Normal data/data_5.csv,135888,50,135839,illustrative row-based windows; no duration or horizon implied
+Normal data/data_6.csv,83320,10,83311,illustrative row-based windows; no duration or horizon implied
+Normal data/data_6.csv,83320,30,83291,illustrative row-based windows; no duration or horizon implied
+Normal data/data_6.csv,83320,50,83271,illustrative row-based windows; no duration or horizon implied
+Normal data/data_7.csv,97656,10,97647,illustrative row-based windows; no duration or horizon implied
+Normal data/data_7.csv,97656,30,97627,illustrative row-based windows; no duration or horizon implied
+Normal data/data_7.csv,97656,50,97607,illustrative row-based windows; no duration or horizon implied
+Normal data/data_8.csv,35513,10,35504,illustrative row-based windows; no duration or horizon implied
+Normal data/data_8.csv,35513,30,35484,illustrative row-based windows; no duration or horizon implied
+Normal data/data_8.csv,35513,50,35464,illustrative row-based windows; no duration or horizon implied
+Normal data/data_9.csv,141169,10,141160,illustrative row-based windows; no duration or horizon implied
+Normal data/data_9.csv,141169,30,141140,illustrative row-based windows; no duration or horizon implied
+Normal data/data_9.csv,141169,50,141120,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_added.csv,1094034,10,1094025,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_added.csv,1094034,30,1094005,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_added.csv,1094034,50,1093985,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_removed.csv,1113858,10,1113849,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_removed.csv,1113858,30,1113829,illustrative row-based windows; no duration or horizon implied
+Topology anomalies/agent_removed.csv,1113858,50,1113809,illustrative row-based windows; no duration or horizon implied

@@ -1,4 +1,0 @@
-stream,files,total_records,columns_per_file,min_records_per_file,max_records_per_file,total_size_bytes
-RTDS measurements,80,3600000,12,37500,125000,497848043
-vIED resource monitor,80,3490,20,30,100,543631
-PCAP frame labels,46,21681923,2,288614,946189,211709320

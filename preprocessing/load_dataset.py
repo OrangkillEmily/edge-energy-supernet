@@ -1,147 +1,83 @@
-"""Load measurement and label files from the CPPS digital-substation dataset."""
+"""Load raw CSV files from the Zenodo CPES dataset."""
 
 from pathlib import Path
 
 import pandas as pd
 
 
-RTDS_SENSOR_COLUMNS = (
-    "I1_a",
-    "I1_b",
-    "I1_c",
-    "V1_a",
-    "V1_b",
-    "V1_c",
-)
-RTDS_STATUS_COLUMNS = (
-    "FLT_input",
-    "CB1_state",
-    "ied_trip_signal",
-    "vied_trip_signal",
-)
-RTDS_TIME_COLUMNS = ("time", "formatted_datetime")
-RTDS_REQUIRED_COLUMNS = (
-    *RTDS_TIME_COLUMNS,
-    *RTDS_SENSOR_COLUMNS,
-    *RTDS_STATUS_COLUMNS,
-)
-ATTACK_LABEL_COLUMNS = ("frame_number", "label")
+CPES_ANOMALY_LABELS = {-1: 1, 1: 0}
+CPES_TIMESTAMP_COLUMN = "date"
+CPES_LABEL_COLUMN = "anomaly"
 
 
-def discover_cpps_rtds_files(data_dir: str | Path) -> list[Path]:
-    """Find all RTDS measurement CSVs below a dataset directory."""
+def discover_cpes_files(data_dir: str | Path) -> list[Path]:
+    """Find CSV files in the Zenodo CPES dataset directory."""
     root = Path(data_dir)
     if not root.is_dir():
-        raise NotADirectoryError(f"CPPS data directory does not exist: {root}")
+        raise NotADirectoryError(f"CPES data directory does not exist: {root}")
 
-    files = sorted(root.rglob("*_rscad.csv"))
+    files = sorted(root.rglob("*.csv"))
     if not files:
-        raise FileNotFoundError(f"No *_rscad.csv files found under {root}")
+        raise FileNotFoundError(f"No CSV files found under {root}")
     return files
 
 
-def cpps_scenario_from_path(path: str | Path) -> str:
-    """Return the dataset scenario path for a run or label file."""
-    path = Path(path)
-    parts = path.parts
-    try:
-        scenarios_index = parts.index("Scenarios")
-    except ValueError:
-        return path.parent.name
-
-    scenario_parts = parts[scenarios_index + 1 : -1]
-    category = scenario_parts[0] if scenario_parts else ""
-    if len(scenario_parts) > 1 and category not in (
-        "Reconnaissance",
-        "SV Injection",
-    ):
-        scenario_parts = scenario_parts[:-1]
-    return "/".join(scenario_parts) or "unknown"
+def cpes_scenario_from_path(path: str | Path, data_dir: str | Path) -> str:
+    """Classify a CPES file from its source directory."""
+    relative = Path(path).resolve().relative_to(Path(data_dir).resolve())
+    parts = {part.casefold() for part in relative.parts[:-1]}
+    if "normal data" in parts:
+        return "normal"
+    if "anomalies in communication behavior" in parts:
+        return "communication_behavior"
+    if "anomalies in the values" in parts:
+        return "value_anomalies"
+    if "topology anomalies" in parts:
+        return "topology_anomalies"
+    raise ValueError(f"Unrecognized CPES source directory for {path}")
 
 
-def _read_rtds_file(path: Path) -> pd.DataFrame:
-    frame = pd.read_csv(path)
-    missing_columns = sorted(set(RTDS_REQUIRED_COLUMNS) - set(frame.columns))
-    if missing_columns:
-        raise ValueError(f"{path} is missing required columns: {missing_columns}")
-    if frame.empty:
-        raise ValueError(f"{path} contains no measurement rows")
-
-    for column in ("time", *RTDS_SENSOR_COLUMNS, *RTDS_STATUS_COLUMNS):
-        frame[column] = pd.to_numeric(frame[column], errors="raise")
-    if frame["time"].isna().any():
-        raise ValueError(f"{path} contains missing relative timestamps")
-    frame["formatted_datetime"] = pd.to_datetime(
-        frame["formatted_datetime"], utc=True, errors="raise"
-    )
-    if frame["formatted_datetime"].isna().any():
-        raise ValueError(f"{path} contains missing absolute timestamps")
-    scenario = cpps_scenario_from_path(path)
-    frame["run_id"] = f"{scenario}/{path.name.removesuffix('_rscad.csv')}"
-    frame["scenario"] = scenario
-    return frame
+def cpes_epoch_seconds(values: pd.Series) -> pd.Series:
+    """Normalize the dataset's epoch timestamps, including millisecond outliers."""
+    epoch = pd.to_numeric(values, errors="raise")
+    if epoch.isna().any():
+        raise ValueError("CPES date column contains missing timestamps")
+    milliseconds = epoch.abs() > 100_000_000_000
+    return epoch.where(~milliseconds, epoch / 1000.0)
 
 
-def load_cpps_rtds(path: str | Path) -> pd.DataFrame:
-    """Load one RTDS CSV or concatenate all RTDS runs found in a directory.
-
-    The returned frame keeps the original measurements and adds ``run_id`` and
-    ``scenario`` columns. It does not align RTDS samples with PCAP frame labels.
-    """
+def load_cpes_dataset_file(
+    path: str | Path, data_dir: str | Path
+) -> pd.DataFrame:
+    """Load one Zenodo CPES CSV while preserving its raw columns and labels."""
     source = Path(path)
-    if source.is_dir():
-        files = discover_cpps_rtds_files(source)
-    elif source.is_file() and source.name.endswith("_rscad.csv"):
-        files = [source]
-    else:
-        raise FileNotFoundError(
-            f"Expected an *_rscad.csv file or CPPS data directory, got: {source}"
-        )
-
-    frame = pd.concat((_read_rtds_file(file) for file in files), ignore_index=True)
-    frame["run_id"] = frame["run_id"].astype("category")
-    frame["scenario"] = frame["scenario"].astype("category")
-    return frame
-
-
-def _read_attack_label_file(path: Path) -> pd.DataFrame:
-    frame = pd.read_csv(path)
-    missing_columns = sorted(set(ATTACK_LABEL_COLUMNS) - set(frame.columns))
-    if missing_columns:
-        raise ValueError(f"{path} is missing required columns: {missing_columns}")
+    frame = pd.read_csv(source, low_memory=False)
     if frame.empty:
-        raise ValueError(f"{path} contains no frame labels")
+        raise ValueError(f"{source} contains no data rows")
+    if CPES_TIMESTAMP_COLUMN not in frame.columns:
+        raise ValueError(f"{source} is missing required column {CPES_TIMESTAMP_COLUMN!r}")
 
-    frame["frame_number"] = pd.to_numeric(frame["frame_number"], errors="raise")
-    frame["label"] = pd.to_numeric(frame["label"], errors="raise")
-    if frame[["frame_number", "label"]].isna().any().any():
-        raise ValueError(f"{path} contains missing frame numbers or labels")
-    if not frame["label"].isin((0, 1)).all():
-        raise ValueError(f"{path} contains labels other than 0 and 1")
-    if (frame["frame_number"] < 1).any():
-        raise ValueError(f"{path} contains non-positive frame numbers")
-    if frame["frame_number"].duplicated().any():
-        raise ValueError(f"{path} contains duplicate frame numbers")
-
-    frame["capture"] = path.stem.removesuffix("_labels")
-    frame["scenario"] = cpps_scenario_from_path(path)
-    return frame
-
-
-def load_cpps_attack_labels(path: str | Path) -> pd.DataFrame:
-    """Load frame-level PCAP labels from one CSV or all label CSVs in a directory."""
-    source = Path(path)
-    if source.is_dir():
-        files = sorted(source.rglob("*_labels.csv"))
-        if not files:
-            raise FileNotFoundError(f"No *_labels.csv files found under {source}")
-    elif source.is_file() and source.name.endswith("_labels.csv"):
-        files = [source]
-    else:
-        raise FileNotFoundError(
-            f"Expected an *_labels.csv file or CPPS data directory, got: {source}"
-        )
-
-    return pd.concat(
-        (_read_attack_label_file(file) for file in files), ignore_index=True
+    epoch_seconds = cpes_epoch_seconds(frame[CPES_TIMESTAMP_COLUMN])
+    frame["timestamp"] = pd.to_datetime(
+        epoch_seconds, unit="s", utc=True, errors="raise"
     )
+    if CPES_LABEL_COLUMN in frame.columns:
+        raw_labels = pd.to_numeric(frame[CPES_LABEL_COLUMN], errors="raise")
+        if raw_labels.isna().any():
+            raise ValueError(f"{source} contains missing anomaly labels")
+        invalid_labels = sorted(set(raw_labels.unique()) - set(CPES_ANOMALY_LABELS))
+        if invalid_labels:
+            raise ValueError(f"{source} contains unsupported anomaly labels: {invalid_labels}")
+        frame["anomaly_raw"] = raw_labels
+        frame[CPES_LABEL_COLUMN] = raw_labels.map(CPES_ANOMALY_LABELS).astype("Int8")
+        frame["label_source"] = "row_label"
+    else:
+        frame["anomaly_raw"] = pd.Series(pd.NA, index=frame.index, dtype="Int8")
+        frame[CPES_LABEL_COLUMN] = pd.Series(pd.NA, index=frame.index, dtype="Int8")
+        frame["label_source"] = "not_provided"
+
+    frame["source_category"] = cpes_scenario_from_path(source, data_dir)
+    frame["source_file"] = source.resolve().relative_to(
+        Path(data_dir).resolve()
+    ).as_posix()
+    return frame

@@ -1,3 +1,0 @@
-stream,files,samples,expected_interval_seconds,median_interval_seconds,min_interval_seconds,max_interval_seconds,median_frequency_hz,min_run_frequency_hz,max_run_frequency_hz,irregular_intervals,duplicate_time_values
-RTDS physical measurements,80,3600000,0.0016,0.0015999999999998238,0.001599999999996271,0.0016000000000246928,625.0000000000688,625.0000000000688,625.0000000014567,0,0
-vIED resource monitor,80,3490,2.0,2.0,1.0,3.0,0.5,,,6,0
