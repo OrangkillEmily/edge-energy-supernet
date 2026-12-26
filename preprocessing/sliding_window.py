@@ -116,30 +116,70 @@ def _split_contiguous_segments(
     return [df.iloc[s:e] for s, e in zip(starts, ends)]
 
 
-def resolve_feature_cols_from_config(df: pd.DataFrame, config: dict[str, Any]) -> list[str]:
-    """Resolve ordered input feature columns (raw features + generated time features).
+_DEFAULT_EXCLUDED_META_COLS = {
+    "date",
+    "datetime",
+    "timestamp",
+    "anomaly",
+    "anomaly_raw",
+    "id",
+    "agent",
+    "msg_type",
+    "sender",
+    "receiver",
+    "neighbor",
+    "timespan",
+    "order",
+    "Unnamed: 0",
+    "label_source",
+    "source_category",
+    "source_file",
+}
 
-    Matches ``configs/data_*_config.yaml`` and ``configs/supernet_config.yaml``:
-    raw measurement columns come first, followed by any generated cyclical/raw
-    time-feature columns present in ``df``.
+
+def resolve_feature_cols_from_config(df: pd.DataFrame, config: dict[str, Any]) -> list[str]:
+    """Resolve ordered input feature columns for LEAD or Zenodo CPES YAML configs.
+
+    - LEAD schema: ``features.raw_features`` followed by generated cyclical/raw
+      ``time_features`` present in ``df``.
+    - Zenodo CPES schema (no ``raw_features``): numeric columns excluding
+      ``features.excluded_columns`` and metadata/label fields, preserving
+      ``engineered_time_features`` at the end when present.
     """
     features_cfg = config.get("features", {})
-    cols: list[str] = list(features_cfg.get("raw_features", []))
+    raw_features = features_cfg.get("raw_features")
+    if raw_features:
+        cols: list[str] = list(raw_features)
+        time_cfg = features_cfg.get("time_features", {})
+        if time_cfg.get("enabled", False):
+            components = list(time_cfg.get("components", []))
+            if time_cfg.get("include_raw_components", False):
+                for comp in components:
+                    if comp in df.columns and comp not in cols:
+                        cols.append(comp)
+            if time_cfg.get("cyclical_encoding", True):
+                for comp in components:
+                    for suffix in ("_sin", "_cos"):
+                        candidate = f"{comp}{suffix}"
+                        if candidate in df.columns and candidate not in cols:
+                            cols.append(candidate)
+        return cols
 
-    time_cfg = features_cfg.get("time_features", {})
-    if time_cfg.get("enabled", False):
-        components = list(time_cfg.get("components", []))
-        if time_cfg.get("include_raw_components", False):
-            for comp in components:
-                if comp in df.columns and comp not in cols:
-                    cols.append(comp)
-        if time_cfg.get("cyclical_encoding", True):
-            for comp in components:
-                for suffix in ("_sin", "_cos"):
-                    candidate = f"{comp}{suffix}"
-                    if candidate in df.columns and candidate not in cols:
-                        cols.append(candidate)
+    excluded = set(_DEFAULT_EXCLUDED_META_COLS) | set(features_cfg.get("excluded_columns", []))
+    label_col = config.get("dataset", {}).get("label_col")
+    if label_col:
+        excluded.add(label_col)
 
+    eng_time = list(features_cfg.get("engineered_time_features", []))
+    eng_time_set = set(eng_time)
+    cols = [
+        col
+        for col in df.select_dtypes(include="number").columns
+        if col not in excluded and col not in eng_time_set
+    ]
+    for col in eng_time:
+        if col in df.columns and col not in cols:
+            cols.append(col)
     return cols
 
 
@@ -364,6 +404,25 @@ def create_sliding_windows(
     skipped_short_segments = 0
 
     use_groups = group_by_col is not None and respect_group_boundary
+    if ordered.empty:
+        return WindowedData(
+            X=np.empty((0, window_size, len(feature_cols)), dtype=np.float32),
+            targets=np.empty((0, window_size, len(resolved_targets)), dtype=np.float32),
+            y=(
+                np.empty((0,), dtype=np.int64)
+                if label_col is not None and label_col in ordered.columns
+                else None
+            ),
+            timestamps=(
+                np.empty((0,), dtype="datetime64[ns]")
+                if include_timestamps and timestamp_col is not None and timestamp_col in ordered.columns
+                else None
+            ),
+            groups=np.empty((0,), dtype=str) if (include_groups and use_groups) else None,
+            feature_cols=list(feature_cols),
+            target_cols=resolved_targets,
+        )
+
     group_iter: list[tuple[Any | None, pd.DataFrame]]
     if use_groups:
         group_iter = [
@@ -457,35 +516,62 @@ def window_fold_from_config(
     config: dict[str, Any],
     feature_cols: list[str] | None = None,
     target_cols: list[str] | None = None,
+    window_size_override: int | None = None,
     max_time_gap: pd.Timedelta | float | int | None = None,
     normal_only_train_windows: bool = False,
 ) -> tuple[WindowedData, WindowedData, WindowedData]:
-    """Create ``(train, val, test)`` 3D sliding windows using a unified YAML config.
+    """Create ``(train, val, test)`` 3D sliding windows for LEAD or Zenodo CPES configs.
 
-    When ``feature_cols`` is omitted, automatically includes ``features.raw_features``
-    plus any generated time features present in ``train_df``.
+    - When ``feature_cols`` is omitted, resolves raw + engineered time features
+      automatically for both config schemas.
+    - When ``windowing.fixed_window_size`` is ``null`` (e.g., Zenodo CPES irregular
+      event streams), ``window_size_override`` must be passed explicitly so the
+      module never invents a window duration silently.
+    - When ``features.target_features`` only names the binary ``label_col``
+      (Zenodo CPES), reconstruction targets default to ``feature_cols``.
     """
     dataset_cfg = config.get("dataset", {})
     features_cfg = config.get("features", {})
     win_cfg = config.get("windowing", {})
 
+    raw_win_size = window_size_override
+    if raw_win_size is None:
+        raw_win_size = win_cfg.get("window_size", win_cfg.get("fixed_window_size"))
+    if raw_win_size is None:
+        raise ValueError(
+            "Config defines no fixed window size (windowing.fixed_window_size is null); "
+            "pass window_size_override explicitly when building 3D tensors for event-driven data."
+        )
+    window_size = int(raw_win_size)
+
+    label_col = dataset_cfg.get("label_col")
     f_cols = (
         list(feature_cols)
         if feature_cols is not None
-        else resolve_feature_cols_from_config(train_df, config)
+        else resolve_feature_cols_from_config(train_df if not train_df.empty else val_df, config)
     )
-    t_cols = (
-        list(target_cols)
-        if target_cols is not None
-        else list(features_cfg.get("target_features", f_cols))
-    )
+    if target_cols is not None:
+        t_cols = list(target_cols)
+    else:
+        cfg_targets = list(features_cfg.get("target_features", f_cols))
+        if label_col and cfg_targets == [label_col]:
+            logger.warning(
+                "features.target_features=%r matches label_col; using input feature_cols (%d cols) as Autoencoder reconstruction targets.",
+                cfg_targets,
+                len(f_cols),
+            )
+            t_cols = list(f_cols)
+        else:
+            t_cols = cfg_targets
+
+    ts_col = "timestamp" if ("timestamp" in train_df.columns or "timestamp" in val_df.columns) else dataset_cfg.get("timestamp_col", "timestamp")
 
     common = dict(
         feature_cols=f_cols,
         target_cols=t_cols,
-        window_size=int(win_cfg.get("window_size", 48)),
-        label_col=dataset_cfg.get("label_col"),
-        timestamp_col=dataset_cfg.get("timestamp_col", "timestamp"),
+        window_size=window_size,
+        label_col=label_col,
+        timestamp_col=ts_col,
         group_by_col=dataset_cfg.get("group_by_col"),
         respect_group_boundary=bool(win_cfg.get("respect_group_boundary", True)),
         max_time_gap=max_time_gap,

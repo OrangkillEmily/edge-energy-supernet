@@ -173,11 +173,20 @@ class TimeSeriesScaler:
             )
 
     def transform(self, df: pd.DataFrame) -> pd.DataFrame:
-        """Apply fitted train-only scaling to a DataFrame without mutating it."""
+        """Apply fitted train-only scaling to a DataFrame without mutating it.
+
+        Empty DataFrames (e.g., per-file splits falling outside a global cutoff)
+        are returned cleanly as empty copies without error.
+        """
         self._check_fitted(df)
         assert self.feature_cols_ is not None and self.global_stats_ is not None
 
         out = df.copy()
+        if out.empty:
+            for col_name in self.feature_cols_:
+                out[col_name] = out[col_name].astype(np.float32)
+            return out
+
         scaled = out[self.feature_cols_].to_numpy(dtype=np.float64, copy=True)
 
         if self.per_group:
@@ -222,6 +231,8 @@ class TimeSeriesScaler:
         assert self.feature_cols_ is not None and self.global_stats_ is not None
 
         out = df.copy()
+        if out.empty:
+            return out
         arr = out[self.feature_cols_].to_numpy(dtype=np.float64, copy=True)
 
         if self.per_group:
@@ -293,6 +304,57 @@ def normalize_fold(
     return train_norm, val_norm, test_norm, scaler
 
 
+_DEFAULT_EXCLUDED_META_COLS = {
+    "date",
+    "datetime",
+    "timestamp",
+    "anomaly",
+    "anomaly_raw",
+    "id",
+    "agent",
+    "msg_type",
+    "sender",
+    "receiver",
+    "neighbor",
+    "timespan",
+    "order",
+    "Unnamed: 0",
+    "label_source",
+    "source_category",
+    "source_file",
+}
+
+
+def _resolve_normalization_cols_from_config(
+    train_df: pd.DataFrame,
+    config: dict[str, Any],
+) -> list[str]:
+    """Select numeric feature columns to normalize for LEAD or Zenodo CPES configs.
+
+    - LEAD schema: returns ``features.raw_features`` (cyclical ``sin/cos`` untouched).
+    - Zenodo CPES schema (no ``raw_features``): returns all numeric measurement
+      columns not in ``features.excluded_columns`` and not cyclical ``*_sin``/``*_cos``.
+    """
+    features_cfg = config.get("features", {})
+    raw_features = features_cfg.get("raw_features")
+    if raw_features:
+        return list(raw_features)
+
+    excluded = set(_DEFAULT_EXCLUDED_META_COLS) | set(features_cfg.get("excluded_columns", []))
+    label_col = config.get("dataset", {}).get("label_col")
+    if label_col:
+        excluded.add(label_col)
+
+    cols: list[str] = []
+    for col in train_df.select_dtypes(include="number").columns:
+        if col in excluded:
+            continue
+        if col.endswith(("_sin", "_cos")):
+            continue
+        cols.append(col)
+    return cols
+
+
 def normalize_from_config(
     train_df: pd.DataFrame,
     val_df: pd.DataFrame,
@@ -301,31 +363,33 @@ def normalize_from_config(
     feature_cols: list[str] | None = None,
     scaler_path: str | Path | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, TimeSeriesScaler]:
-    """Run ``normalize_fold`` using a unified ``data_*_config.yaml`` dictionary.
+    """Run ``normalize_fold`` using either LEAD or Zenodo CPES YAML configs.
 
-    If ``feature_cols`` is omitted, normalizes ``features.raw_features`` only
-    (leaving cyclical ``sin/cos`` time encodings untouched because they are
-    already bounded in ``[-1, 1]``).
+    When ``normalization`` is omitted (e.g., Zenodo CPES config), defaults to
+    train-only ``standard`` scaling with ``per_group=False`` and ``eps=1e-8``.
     """
     dataset_cfg = config.get("dataset", {})
     norm_cfg = config.get("normalization", {})
-    features_cfg = config.get("features", {})
 
     if not norm_cfg.get("fit_on_train_only", True):
         raise ValueError(
             "normalization.fit_on_train_only must be True to prevent data leakage."
         )
 
-    cols = list(feature_cols) if feature_cols is not None else list(features_cfg.get("raw_features", []))
+    cols = (
+        list(feature_cols)
+        if feature_cols is not None
+        else _resolve_normalization_cols_from_config(train_df, config)
+    )
     if not cols:
-        raise ValueError("No feature columns provided or found in config['features']['raw_features'].")
+        raise ValueError("No numeric feature columns provided or resolved from config.")
 
     return normalize_fold(
         train_df=train_df,
         val_df=val_df,
         test_df=test_df,
         feature_cols=cols,
-        method=str(norm_cfg.get("scaler", "robust")),
+        method=str(norm_cfg.get("scaler", "standard")),
         per_group=bool(norm_cfg.get("per_group", False)),
         group_by_col=dataset_cfg.get("group_by_col"),
         eps=float(norm_cfg.get("eps", 1e-8)),

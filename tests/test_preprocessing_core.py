@@ -9,6 +9,7 @@ Covers:
 
 from __future__ import annotations
 
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -31,8 +32,10 @@ from preprocessing.sliding_window import (
 )
 from preprocessing.split_data import (
     compute_expanding_window_boundaries,
+    split_cpes_frame,
     split_from_config,
     split_time_series,
+    temporal_cutoffs,
 )
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -613,6 +616,136 @@ class TestEndToEndConfigs(unittest.TestCase):
                 te_min = te_w.timestamps[te_w.groups == bid].min()
                 self.assertGreater(va_min - tr_max, np.timedelta64(48, "h"))
                 self.assertGreater(te_min - va_max, np.timedelta64(48, "h"))
+
+    def test_cpes_temporal_cutoffs_and_split_cpes_frame_contract(self) -> None:
+        ts = pd.date_range("2019-04-05", periods=10, freq="1h", tz="UTC")
+        # Duplicate timestamp right across boundary to verify equal timestamps stay together
+        ts_dup = ts.insert(7, ts[6])
+        frame = pd.DataFrame(
+            {
+                "timestamp": ts_dup,
+                "value": np.arange(len(ts_dup), dtype=np.float64),
+                "anomaly": [0, 1, 0, 0, 1, 0, 0, 1, 0, 1, 0],
+            }
+        )
+        tr_cut, va_cut = temporal_cutoffs(
+            ts_dup.tz_convert("UTC").tz_localize(None).to_numpy(dtype="datetime64[ns]"),
+            train_ratio=0.70,
+            validation_ratio=0.15,
+        )
+        parts = split_cpes_frame(frame, tr_cut, va_cut)
+        self.assertEqual(
+            set(parts.keys()),
+            {"train", "train_excluded_anomalies", "valid", "test"},
+        )
+        self.assertTrue(parts["train"]["anomaly"].eq(0).all())
+        self.assertTrue(parts["train_excluded_anomalies"]["anomaly"].eq(1).all())
+        self.assertLessEqual(parts["train"]["timestamp"].max(), tr_cut)
+        self.assertLessEqual(parts["train_excluded_anomalies"]["timestamp"].max(), tr_cut)
+        self.assertGreater(parts["valid"]["timestamp"].min(), tr_cut)
+        self.assertGreater(parts["test"]["timestamp"].min(), va_cut)
+
+        # Unlabeled topology file case (all-NaN anomaly)
+        unlabeled = frame.copy()
+        unlabeled["anomaly"] = np.nan
+        unlabeled_parts = split_cpes_frame(unlabeled, tr_cut, va_cut)
+        self.assertEqual(set(unlabeled_parts.keys()), {"train", "valid", "test"})
+        self.assertTrue(unlabeled_parts["test"]["anomaly"].isna().all())
+
+    def test_zenodo_cpes_config_from_origin_main_end_to_end(self) -> None:
+        raw_yaml = subprocess.check_output(
+            ["git", "show", "origin/main:configs/data_cpes_config.yaml"],
+            cwd=REPO_ROOT,
+            text=True,
+        )
+        cfg = yaml.safe_load(raw_yaml)
+        self.assertEqual(cfg["splitting"]["method"], "global_chronological")
+
+        rng = np.random.default_rng(7934270)
+        n = 300
+        ts = pd.date_range("2019-04-05", periods=n, freq="5min", tz="UTC")
+        df = pd.DataFrame(
+            {
+                "date": ts.astype("int64") // 10**9,
+                "timestamp": ts,
+                "agent": 1,
+                "msg_type": 5,
+                "id": [f"evt-{i}" for i in range(n)],
+                "msg_size": rng.normal(78.0, 5.0, size=n),
+                "power_flow": rng.normal(120.0, 20.0, size=n),
+                "elapsed_seconds": np.arange(n, dtype=np.float64) * 300.0,
+                "hour_sin": np.sin(2 * np.pi * ts.hour / 24.0),
+                "hour_cos": np.cos(2 * np.pi * ts.hour / 24.0),
+                "day_of_week_sin": np.sin(2 * np.pi * ts.dayofweek / 7.0),
+                "day_of_week_cos": np.cos(2 * np.pi * ts.dayofweek / 7.0),
+                "anomaly": rng.choice([0, 1], size=n, p=[0.9, 0.1]),
+                "anomaly_raw": 1,
+                "source_category": "normal",
+                "source_file": "Normal data/data_0.csv",
+            }
+        )
+
+        folds = split_from_config(df, cfg)
+        self.assertEqual(len(folds), 1)
+        fold = folds[0]
+        self.assertEqual(fold.summary["method"], "global_chronological")
+        self.assertTrue((fold.train["anomaly"] == 0).all())
+        self.assertIsNotNone(fold.train_excluded_anomalies)
+        self.assertTrue((fold.train_excluded_anomalies["anomaly"] == 1).all())
+
+        tr_n, va_n, te_n, scaler = normalize_from_config(fold.train, fold.val, fold.test, cfg)
+        # Ensure IDs, coded agent fields, label, and cyclical sin/cos were NOT scaled
+        self.assertEqual(scaler.feature_cols_, ["msg_size", "power_flow", "elapsed_seconds"])
+        np.testing.assert_allclose(tr_n["hour_sin"].to_numpy(), fold.train["hour_sin"].to_numpy())
+        self.assertTrue(tr_n["agent"].eq(1).all())
+
+        # Must require explicit window_size_override because fixed_window_size is null
+        with self.assertRaises(ValueError):
+            window_fold_from_config(tr_n, va_n, te_n, cfg)
+
+        tr_w, va_w, te_w = window_fold_from_config(
+            tr_n, va_n, te_n, cfg, window_size_override=16
+        )
+        # Expected inputs: 2 raw numeric + 5 engineered time = 7 features; target excludes label 'anomaly'
+        self.assertEqual(tr_w.X.shape[1:], (16, 7))
+        self.assertEqual(tr_w.targets.shape[1:], (16, 7))
+        self.assertNotIn("anomaly", tr_w.feature_cols)
+        self.assertNotIn("agent", tr_w.feature_cols)
+        self.assertNotIn("anomaly", tr_w.target_cols)
+        self.assertTrue(np.all(np.isfinite(tr_w.X)))
+        self.assertTrue(np.all(np.isfinite(va_w.X)))
+        self.assertTrue(np.all(np.isfinite(te_w.X)))
+
+    def test_empty_val_test_passthrough(self) -> None:
+        raw_yaml = subprocess.check_output(
+            ["git", "show", "origin/main:configs/data_cpes_config.yaml"],
+            cwd=REPO_ROOT,
+            text=True,
+        )
+        cfg = yaml.safe_load(raw_yaml)
+        ts = pd.date_range("2019-04-05", periods=50, freq="1min", tz="UTC")
+        train_df = pd.DataFrame(
+            {
+                "timestamp": ts,
+                "msg_size": np.linspace(1.0, 50.0, 50),
+                "elapsed_seconds": np.arange(50, dtype=np.float64),
+                "hour_sin": 0.0,
+                "anomaly": 0,
+            }
+        )
+        empty_df = train_df.iloc[0:0].copy()
+
+        tr_n, va_n, te_n, _ = normalize_from_config(train_df, empty_df, empty_df, cfg)
+        self.assertEqual(len(tr_n), 50)
+        self.assertTrue(va_n.empty)
+        self.assertTrue(te_n.empty)
+
+        tr_w, va_w, te_w = window_fold_from_config(
+            tr_n, va_n, te_n, cfg, window_size_override=8
+        )
+        self.assertEqual(tr_w.X.shape, (43, 8, 3))
+        self.assertEqual(va_w.X.shape, (0, 8, 3))
+        self.assertEqual(te_w.X.shape, (0, 8, 3))
 
 
 if __name__ == "__main__":

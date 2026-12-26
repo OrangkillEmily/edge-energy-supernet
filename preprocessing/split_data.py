@@ -1,7 +1,9 @@
-"""Leakage-free Time-Series Expanding Window Cross-Validation splitting utilities.
+"""Leakage-free chronological and Expanding Window CV splitting utilities.
 
-Designed as a shared core module for both univariate grouped datasets (LEAD 1.0)
-and multivariate datasets (CPES / CPPS), aligned with ``configs/data_*_config.yaml``.
+Designed as a shared core module supporting both:
+- Regular grouped/univariate time series (LEAD 1.0 ``expanding_window`` CV), and
+- Irregular event-based CPES data (Zenodo 7934270 ``global_chronological`` splits),
+preserving full compatibility with ``preprocessing/process_cpes.py``.
 """
 
 from __future__ import annotations
@@ -30,13 +32,90 @@ class SplitIndices:
 
 @dataclass
 class FoldSplit:
-    """Materialized DataFrames and metadata for a single CV fold."""
+    """Materialized DataFrames and metadata for a single CV or chronological split."""
 
     fold: int
     train: pd.DataFrame
     val: pd.DataFrame
     test: pd.DataFrame
     summary: dict[str, Any] = field(default_factory=dict)
+    train_excluded_anomalies: pd.DataFrame | None = None
+
+
+def temporal_cutoffs(
+    timestamps: np.ndarray,
+    train_ratio: float = 0.70,
+    validation_ratio: float = 0.15,
+) -> tuple[pd.Timestamp, pd.Timestamp]:
+    """Return global UTC timestamp boundaries, keeping equal timestamps together.
+
+    Preserved for full compatibility with ``preprocessing/process_cpes.py`` and
+    ``configs/data_cpes_config.yaml`` (Zenodo 7934270 ``global_chronological``).
+    """
+    if not 0.0 < train_ratio < 1.0:
+        raise ValueError("train_ratio must be between 0 and 1")
+    if not 0.0 < validation_ratio < 1.0:
+        raise ValueError("validation_ratio must be between 0 and 1")
+    if train_ratio + validation_ratio >= 1.0:
+        raise ValueError("train_ratio + validation_ratio must be less than 1")
+
+    values = np.asarray(timestamps, dtype="datetime64[ns]")
+    if values.size == 0 or np.isnat(values).any():
+        raise ValueError("timestamps must contain at least one valid value")
+    boundaries = np.quantile(
+        values.astype("int64"),
+        [train_ratio, train_ratio + validation_ratio],
+    ).astype("int64")
+    return tuple(
+        pd.Timestamp(value, unit="ns", tz="UTC") for value in boundaries
+    )
+
+
+def split_cpes_frame(
+    frame: pd.DataFrame,
+    train_cutoff: pd.Timestamp,
+    validation_cutoff: pd.Timestamp,
+    timestamp_col: str = "timestamp",
+    label_col: str = "anomaly",
+) -> dict[str, pd.DataFrame]:
+    """Split an event-based CPES DataFrame by global UTC timestamp cutoffs.
+
+    Keeps equal timestamps together (``<= cutoff`` vs ``> cutoff``), filters
+    ``train`` to normal rows (``anomaly == 0``), preserves labeled anomalies from
+    the training period under ``train_excluded_anomalies``, and retains only
+    labeled rows in ``valid`` / ``test`` when labels are present.
+    """
+    timestamp = pd.to_datetime(frame[timestamp_col], utc=True, errors="raise")
+    train_cutoff_ts = pd.Timestamp(train_cutoff)
+    val_cutoff_ts = pd.Timestamp(validation_cutoff)
+    if train_cutoff_ts.tzinfo is None:
+        train_cutoff_ts = train_cutoff_ts.tz_localize("UTC")
+    if val_cutoff_ts.tzinfo is None:
+        val_cutoff_ts = val_cutoff_ts.tz_localize("UTC")
+
+    train_period = timestamp <= train_cutoff_ts
+    validation_period = (timestamp > train_cutoff_ts) & (
+        timestamp <= val_cutoff_ts
+    )
+    test_period = timestamp > val_cutoff_ts
+
+    if label_col not in frame.columns or not frame[label_col].notna().any():
+        return {
+            "train": frame.loc[train_period],
+            "valid": frame.loc[validation_period],
+            "test": frame.loc[test_period],
+        }
+
+    labels = frame[label_col]
+    labeled = labels.notna()
+    normal = labels.eq(0).fillna(False)
+    anomaly = labels.eq(1).fillna(False)
+    return {
+        "train": frame.loc[train_period & normal],
+        "train_excluded_anomalies": frame.loc[train_period & anomaly],
+        "valid": frame.loc[validation_period & labeled],
+        "test": frame.loc[test_period & labeled],
+    }
 
 
 def compute_expanding_window_boundaries(
@@ -56,27 +135,10 @@ def compute_expanding_window_boundaries(
     - purge gap: ``[val_end, test_start)`` of length ``gap``
     - ``test``:  ``[test_start, test_end)``
 
-    With the project default ratios (``0.40 / 0.15 / 0.15``), ``0.30`` of the timeline
-    remains for expanding the training window. Choosing ``n_folds=3`` gives an
-    expansion step of roughly ``0.15 * n_samples``, so validation and test windows
-    across folds shift forward cleanly with minimal overlap.
-
-    Args:
-        n_samples: Total length of the time-ordered sequence.
-        n_folds: Number of expanding folds (must be >= 1).
-        min_train_ratio: Fraction of samples in fold 1's training segment.
-        val_ratio: Fraction of samples in each fold's validation segment.
-        test_ratio: Fraction of samples in each fold's test segment.
-        gap: Number of purge samples inserted between train/val and val/test
-            (typically equal to ``window_size``) to prevent window overlap leakage.
-
-    Returns:
-        List of dicts with keys ``fold``, ``train_start``, ``train_end``,
-        ``val_start``, ``val_end``, ``test_start``, ``test_end``.
-
-    Raises:
-        ValueError: If parameters are invalid or ``n_samples`` is too short to fit
-            even one fold with the requested ratios and gaps.
+    With the LEAD 1.0 default ratios (``0.40 / 0.15 / 0.15``), ``0.30`` of the
+    timeline remains for expanding the training window. Choosing ``n_folds=3``
+    gives an expansion step of roughly ``0.15 * n_samples``, so validation and
+    test windows across folds shift forward cleanly with minimal overlap.
     """
     if n_samples <= 0:
         raise ValueError(f"n_samples must be positive, got {n_samples}")
@@ -209,36 +271,7 @@ def split_time_series(
     train_on_normal_only: bool = True,
     normal_label: int | float = 0,
 ) -> list[FoldSplit]:
-    """Split a time-series DataFrame into expanding-window CV folds.
-
-    Handles both:
-    - Grouped datasets (e.g., LEAD 1.0 by ``building_id``, CPPS by ``run_id``) when
-      ``group_by_col`` is set and ``split_within_group=True``.
-    - Single continuous multivariate series when ``group_by_col`` is ``None`` or
-      ``split_within_group=False``.
-
-    Args:
-        df: Input DataFrame.
-        timestamp_col: Column used to order samples chronologically.
-        label_col: Binary anomaly label column (``0`` = normal, ``1`` = anomaly).
-            May be ``None`` when no aligned sample labels exist (e.g., raw CPPS RTDS).
-        group_by_col: Optional entity/run identifier column.
-        n_folds: Number of expanding-window folds.
-        min_train_ratio: Minimum training fraction in fold 1.
-        val_ratio: Validation fraction per fold.
-        test_ratio: Test fraction per fold.
-        gap: Purge gap (in rows) between train/val and val/test.
-        shuffle: Must stay ``False``.
-        sort_by_time: Whether to stably sort rows by ``(group_by_col, timestamp_col)``.
-        split_within_group: Split independently inside each group if ``group_by_col``
-            is provided.
-        train_on_normal_only: If ``True``, keep only normal samples in ``train``
-            while preserving anomalies in ``val`` and ``test``.
-        normal_label: Value indicating normal operation in ``label_col``.
-
-    Returns:
-        List of ``FoldSplit`` objects ordered from ``fold=1`` to ``fold=n_folds``.
-    """
+    """Split a regular time-series DataFrame into expanding-window CV folds."""
     ordered = _validate_and_sort_df(
         df=df,
         timestamp_col=timestamp_col,
@@ -328,6 +361,7 @@ def split_time_series(
 
         summary: dict[str, Any] = {
             "fold": k + 1,
+            "method": "expanding_window",
             "train_rows_raw": train_rows_before_filter,
             "train_rows": len(train_df),
             "train_anomalies_dropped": dropped_anomalies,
@@ -338,8 +372,8 @@ def split_time_series(
         }
 
         if label_col is not None and label_col in ordered.columns:
-            summary["val_anomaly_rate"] = float((val_df[label_col] != normal_label).mean())
-            summary["test_anomaly_rate"] = float((test_df[label_col] != normal_label).mean())
+            summary["val_anomaly_rate"] = float((val_df[label_col] != normal_label).mean()) if len(val_df) else 0.0
+            summary["test_anomaly_rate"] = float((test_df[label_col] != normal_label).mean()) if len(test_df) else 0.0
 
         if timestamp_col is not None and not use_groups:
             summary["train_time_range"] = (
@@ -378,33 +412,113 @@ def split_time_series(
     return folds
 
 
+def _resolve_normalized_timestamp_col(df: pd.DataFrame, config_col: str | None) -> str:
+    """Prefer normalized UTC ``timestamp`` column (Zenodo CPES) when available."""
+    if "timestamp" in df.columns:
+        return "timestamp"
+    if config_col is not None and config_col in df.columns:
+        return config_col
+    raise ValueError(
+        f"Neither 'timestamp' nor configured timestamp_col={config_col!r} found in DataFrame."
+    )
+
+
 def split_from_config(
     df: pd.DataFrame,
     config: dict[str, Any],
     n_folds_override: int | None = None,
     train_on_normal_only_override: bool | None = None,
 ) -> list[FoldSplit]:
-    """Run ``split_time_series`` using a unified ``data_*_config.yaml`` dictionary.
+    """Split a DataFrame according to either LEAD or Zenodo CPES YAML configs.
 
-    Args:
-        df: Input DataFrame (cleaned and feature-engineered).
-        config: Parsed YAML dictionary with ``dataset`` and ``splitting`` sections.
-        n_folds_override: Optional override for ``splitting.n_folds``.
-        train_on_normal_only_override: Optional override for
-            ``dataset.train_on_normal_only`` (e.g., set ``False`` when callers
-            prefer to preserve contiguous timestamps and filter anomalous
-            windows after sliding-window creation).
-
-    Returns:
-        List of ``FoldSplit`` objects.
+    Supports:
+    - ``splitting.method == "expanding_window"`` (LEAD 1.0)
+    - ``splitting.method == "global_chronological"`` (Zenodo 7934270 CPES)
     """
     dataset_cfg = config.get("dataset", {})
     split_cfg = config.get("splitting", {})
 
-    method = split_cfg.get("method", "expanding_window")
+    if split_cfg.get("shuffle", False):
+        raise ValueError(
+            "shuffle=True is forbidden for time-series splitting to prevent future data leakage."
+        )
+
+    method = str(split_cfg.get("method", "expanding_window"))
+    if method == "global_chronological":
+        ts_col = _resolve_normalized_timestamp_col(df, dataset_cfg.get("timestamp_col"))
+        label_col = str(dataset_cfg.get("label_col", "anomaly") or "anomaly")
+        train_ratio = float(split_cfg.get("train_ratio", 0.70))
+        val_ratio = float(split_cfg.get("validation_ratio", split_cfg.get("val_ratio", 0.15)))
+
+        ts_utc = pd.to_datetime(df[ts_col], utc=True, errors="raise")
+        train_cutoff, validation_cutoff = temporal_cutoffs(
+            ts_utc.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy(dtype="datetime64[ns]"),
+            train_ratio=train_ratio,
+            validation_ratio=val_ratio,
+        )
+        train_on_normal_only = (
+            bool(train_on_normal_only_override)
+            if train_on_normal_only_override is not None
+            else bool(dataset_cfg.get("train_on_normal_only", True))
+        )
+
+        if train_on_normal_only:
+            parts = split_cpes_frame(
+                df,
+                train_cutoff=train_cutoff,
+                validation_cutoff=validation_cutoff,
+                timestamp_col=ts_col,
+                label_col=label_col,
+            )
+            excluded = parts.get("train_excluded_anomalies")
+        else:
+            ts_series = pd.to_datetime(df[ts_col], utc=True, errors="raise")
+            parts = {
+                "train": df.loc[ts_series <= train_cutoff],
+                "valid": df.loc[(ts_series > train_cutoff) & (ts_series <= validation_cutoff)],
+                "test": df.loc[ts_series > validation_cutoff],
+            }
+            excluded = None
+
+        train_df = parts["train"].reset_index(drop=True)
+        val_df = parts["valid"].reset_index(drop=True)
+        test_df = parts["test"].reset_index(drop=True)
+        excluded_df = excluded.reset_index(drop=True) if excluded is not None else None
+        dropped = len(excluded_df) if excluded_df is not None else 0
+
+        summary: dict[str, Any] = {
+            "fold": 1,
+            "method": "global_chronological",
+            "train_cutoff": train_cutoff.isoformat(),
+            "validation_cutoff": validation_cutoff.isoformat(),
+            "train_rows": len(train_df),
+            "train_anomalies_dropped": dropped,
+            "val_rows": len(val_df),
+            "test_rows": len(test_df),
+        }
+        if train_df.empty:
+            logger.warning("Global chronological train split is empty (cutoff=%s).", train_cutoff.isoformat())
+        logger.info(
+            "Global chronological split ready | train=%d (excluded %d anomalies) | valid=%d | test=%d",
+            len(train_df),
+            dropped,
+            len(val_df),
+            len(test_df),
+        )
+        return [
+            FoldSplit(
+                fold=1,
+                train=train_df,
+                val=val_df,
+                test=test_df,
+                summary=summary,
+                train_excluded_anomalies=excluded_df,
+            )
+        ]
+
     if method != "expanding_window":
         raise ValueError(
-            f"Unsupported splitting.method={method!r}; expected 'expanding_window'."
+            f"Unsupported splitting.method={method!r}; expected 'expanding_window' or 'global_chronological'."
         )
 
     n_folds = int(n_folds_override if n_folds_override is not None else split_cfg.get("n_folds", 3))
@@ -413,6 +527,7 @@ def split_from_config(
         if train_on_normal_only_override is not None
         else bool(dataset_cfg.get("train_on_normal_only", True))
     )
+    normal_label = dataset_cfg.get("normal_label", 0)
     return split_time_series(
         df=df,
         timestamp_col=dataset_cfg.get("timestamp_col", "timestamp"),
@@ -427,4 +542,5 @@ def split_from_config(
         sort_by_time=bool(dataset_cfg.get("sort_by_time", True)),
         split_within_group=bool(split_cfg.get("split_within_group", True)),
         train_on_normal_only=train_on_normal_only,
+        normal_label=normal_label,
     )
