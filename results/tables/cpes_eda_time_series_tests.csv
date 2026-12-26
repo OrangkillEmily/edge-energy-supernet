@@ -1,0 +1,2 @@
+series,frequency,adf_statistic,adf_p_value,interpretation,note
+Anomalies in communication behavior/15m_2012_50p.csv,hourly event counts,-12.391056507400313,4.788137407554889e-23,reject unit-root null at 0.05,"One-hour lag; tests hourly activity counts, not irregular event values."

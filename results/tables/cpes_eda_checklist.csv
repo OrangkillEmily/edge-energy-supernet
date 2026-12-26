@@ -1,0 +1,15 @@
+item,deliverable,status,evidence_or_limitation
+1,Dataset Information,complete,"Zenodo source, DOI, source purpose, file inventory, sizes, rows/columns, time coverage, and event cadence."
+2,Data Dictionary,partial,"All observed columns, types, roles, and scenario presence are listed; meanings absent from the source codebook are explicitly marked undocumented."
+3,Data Quality Report,complete,"Missingness, parse failures, infinities, exact duplicates, label-domain checks, timestamp order, and inter-event gaps."
+4,Descriptive Statistics,complete,"Per-file numeric feature summary includes mean, median, standard deviation, variance, min/max, quartiles, IQR, skewness, and kurtosis."
+5,Sensor Distribution,not_applicable,"This dataset contains agent/message event features, not identified physical sensor channels; proxy feature histograms and boxplots are supplied."
+6,Time Series Visualization,partial,"Hourly event-rate series, rolling statistics, ACF/PACF, and 24-hour event-count decomposition are included; change-point detection is not performed."
+7,Correlation Heatmap,partial,Pearson and Spearman matrices cover sampled common numeric features; voltage/current correlation is not applicable because those channels are absent.
+8,Outlier Analysis,partial,IQR and |z| > 3 candidates plus feature boxplots are supplied; physical limits and time-highlighted outlier attribution are unavailable.
+9,Domain Comparison,partial,"Sampled category statistics, KS tests, PSI, and distribution overlays are included; concept drift and causal domain effects are not established."
+10,PCA/t-SNE/UMAP,complete,PCA visualization supplied for sampled labeled rows; no claim of causal domain separation.
+11,Stationarity Analysis,partial,ADF is applied to regular hourly event counts only; event-value stationarity is not inferred from irregular timestamps.
+12,Sliding Window Feasibility,partial,"Event-count window feasibility is tabulated for illustrative sizes; fixed-duration windows, input length, and horizon are not prescribed."
+13,Train/Val/Test Feasibility,complete,Chronological split counts are documented; feature-window leakage is flagged separately for review.
+14,EDA Conclusion,complete,Dataset-specific findings and limitations are summarized below.

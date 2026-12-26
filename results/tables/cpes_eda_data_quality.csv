@@ -1,0 +1,1665 @@
+file,column,dtype,type_group,missing_values,missing_percent,parse_failures_if_numeric,infinite_values,invalid_source_labels
+Anomalies in communication behavior/15m_2012_50p.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,value,float64,numerical,6121,5.123118900550729,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,sender,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,receiver,float64,numerical,72836,60.96185071728687,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,timespan,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in communication behavior/15m_2012_50p.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,value,float64,numerical,5360,3.3315308259834544,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,sender,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,receiver,float64,numerical,119946,74.55294709951706,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,timespan,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in communication behavior/1m_8996_50p.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,value,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,sender,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,receiver,float64,numerical,96572,50.014242137045606,0,0,0
+Anomalies in the values/500_p.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,max,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,timespan,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_4hours,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent0_4hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_4hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent1_4hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_4hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent2_4hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_4hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent3_4hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_4hour,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,agent4_4hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Anomalies in the values/500_p.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_0.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,receiver,float64,numerical,44703,44.2568905433233,0,0,0
+Normal data/data_0.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_0.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_0.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_0.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_1.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,receiver,float64,numerical,36876,61.05298013245033,0,0,0
+Normal data/data_1.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_1.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_1.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_1.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_2.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,receiver,float64,numerical,54803,55.85531411798279,0,0,0
+Normal data/data_2.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_2.csv,timespan,object,categorical_or_text,137,0.13963064128174812,0,0,0
+Normal data/data_2.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_2.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_2.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_3.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,receiver,float64,numerical,65930,57.95687298364057,0,0,0
+Normal data/data_3.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_3.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_3.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_3.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_4.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,receiver,float64,numerical,88927,50.6697891204139,0,0,0
+Normal data/data_4.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_4.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_4.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_4.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_5.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,receiver,float64,numerical,91066,67.01548333922054,0,0,0
+Normal data/data_5.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_5.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_5.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_5.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_6.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,receiver,float64,numerical,31221,37.471195391262604,0,0,0
+Normal data/data_6.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_6.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_6.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_6.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_7.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,receiver,float64,numerical,44298,45.3612681248464,0,0,0
+Normal data/data_7.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_7.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_7.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_7.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_8.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,receiver,float64,numerical,13631,38.383127305493765,0,0,0
+Normal data/data_8.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_8.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_8.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_8.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_9.csv,agent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,value,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,sender,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,receiver,float64,numerical,107602,76.22211675367822,0,0,0
+Normal data/data_9.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,actual_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,max,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,is_below_flex,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,is_below_max,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,anomaly,Int8,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Normal data/data_9.csv,timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_30sec,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_30sec_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_5min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_5min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_15min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_15min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_30min,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_30min_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_hour_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,corret_timespan,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_6hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_6hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_12hours_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_3hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_3hour,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_3hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_9hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_9hours_msg_sent,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_6hours_send,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_6hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent0_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent1_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent2_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent3_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,agent4_12hours,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,order,int64,numerical,0,0.0,0,0,0
+Normal data/data_9.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Normal data/data_9.csv,anomaly_raw,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,Unnamed: 0,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,datetime,object,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,agent,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,value,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,sender,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,receiver,float64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,timespan,object,categorical_or_text,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_added.csv,anomaly_raw,Int8,numerical,1094034,100.0,0,0,0
+Topology anomalies/agent_added.csv,anomaly,Int8,numerical,1094034,100.0,0,0,0
+Topology anomalies/agent_removed.csv,Unnamed: 0,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,date,float64,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,datetime,object,datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,agent,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,msg_type,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,msg_size,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,value,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,sender,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,receiver,float64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,neighbor,int64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,id,object,categorical_or_text,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,timespan,float64,numerical,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,timestamp,"datetime64[ns, UTC]",datetime_or_epoch_timestamp,0,0.0,0,0,0
+Topology anomalies/agent_removed.csv,anomaly_raw,Int8,numerical,1113858,100.0,0,0,0
+Topology anomalies/agent_removed.csv,anomaly,Int8,numerical,1113858,100.0,0,0,0

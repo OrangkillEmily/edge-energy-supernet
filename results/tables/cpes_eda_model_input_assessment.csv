@@ -1,0 +1,10 @@
+item,status,assessment
+Features,defined,"Numeric model features exclude target, timestamps, identifiers, and coded fields; 61 numeric columns are common to all labeled source files. See processed summary for per-file counts."
+Target,defined,anomaly: source 1 maps to normal 0; source -1 maps to anomaly 1. Topology files have no target and remain unlabeled.
+Time and event length,defined,Rows are irregular message events; use event-order sequences unless the model explicitly resamples to a regular time grid.
+Input length,not_prescribed,"Candidate row windows of 10, 30, and 50 events are tabulated only for feasibility; select the final input length using validation."
+Prediction horizon,not_defined,"The dataset defines event labels, not a future prediction horizon; choose and document one as a modeling objective."
+Train/validation/test,defined,"Global chronological split; train=986,682; train_excluded_anomalies=74,367; valid=227,367; test=227,368; unlabeled=2,207,892."
+Normalization,not_applied,"EDA reports raw scales; if a scaler is used, fit it on training data only and reuse it for validation/test."
+Source/target domains,exploratory,"Source categories are available for comparison, but scenario and label distributions are confounded."
+Data leakage,review_required,Chronological splitting and target/ID exclusion are in place. Audit precomputed agent/window features for overlapping or future information before training.
